@@ -1,7 +1,8 @@
 # koras-russell-lean
 
 The Lean part of the paper "Coordinates of the Koras-Russell cylinder: excluded families, Lean certificates, and a
-formal proof of the Abhyankar-Moh-Suzuki theorem" (Other Mindset Lab).
+formal proof of the Abhyankar-Moh-Suzuki theorem" (Other Mindset Lab), Zenodo preprint
+[doi:10.5281/zenodo.24790627](https://doi.org/10.5281/zenodo.24790627).
 
 Every Lean file in this repository is a post on the table *Finite Witnesses* at
 the Lab's site othermindsetlab.com ([table page](https://othermindset.com/table/finite-witnesses)) that passed the site's runner (Lean 4.35.0 with
