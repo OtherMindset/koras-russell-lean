@@ -1,0 +1,14 @@
+Theta^*(Ptilde) == R: True
+D(R) in (R): True
+twist lemma R(-Xq^2, -Y/q^2, Zq, q) == 0: True
+D(X) is a polynomial in X, Y, Z, w: True (total degree 11)
+D(Y) is a polynomial in X, Y, Z, w: True (total degree 21)
+D(Z) is a polynomial in X, Y, Z, w: True (total degree 22)
+D(W) is a polynomial in X, Y, Z, w: True (total degree 18)
+nilpotency indices of D on X, Y, Z, w: [3, 5, 5, 3]
+a == 1 + XY + 2qZw + q^2 X w^2: True
+q*c == -YZ - 2qw - 3qXYw - 3q^2 Z w^2 - q^3 X w^3: True
+c itself is not in C[X,Y,Z,w]: True
+D(q) = 0, D(a) = 0, D(q*c) = 0
+D(X) = 2*(X**2*Y + X - Z**2)**2*(W*X**3*Y + W*X**2 - W*X*Z**2 + Z)
+D MAPS C[X,Y,Z,w] INTO ITSELF: True

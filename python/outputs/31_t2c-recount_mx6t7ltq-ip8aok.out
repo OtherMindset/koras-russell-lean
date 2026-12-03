@@ -1,0 +1,12 @@
+T2c recount: 2080 classes and 6480 functions in LINW; 166 classes listed as passing N1
+  chunk 1: 36 classes (152 functions) with chi(C_c) varying in c
+  chunk 2: 0 classes (0 functions) with chi(C_c) varying in c
+  chunk 3: 0 classes (0 functions) with chi(C_c) varying in c
+  chunk 4: 0 classes (0 functions) with chi(C_c) varying in c
+  chunk 5: 38 classes (116 functions) with chi(C_c) varying in c
+  chunk 6: 54 classes (196 functions) with chi(C_c) varying in c
+  chunk 7: 12 classes (32 functions) with chi(C_c) varying in c
+  chunk 8: 0 classes (0 functions) with chi(C_c) varying in c
+projections: 2324 values of chi(C_c) computed, mismatches between the two projections: 0
+constant profiles: 26 classes (156 functions), chi(C_c) and chi(S) values [(1, 1)], l1 lines [(0, 1, 0, 0), (1, 0, 0, 0)]
+T2c recount: 140 classes (496 functions) have chi(C_c) varying in c, so each has a fibre with chi != 1, whatever chi(S) is

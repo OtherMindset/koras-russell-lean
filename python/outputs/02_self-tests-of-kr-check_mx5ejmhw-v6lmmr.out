@@ -1,0 +1,15 @@
+PASS P1 trivial {x=0}
+PASS P1b twisted graph
+PASS P2 Danielewski pair
+PASS P3 number field a^2=2
+PASS P4 cubic f, self-map needing reduction
+PASS N1 Danielewski W2 doubled
+PASS N1 KR psi kills x,z,t
+PASS N2 perturbed coefficient
+PASS N3 wrong hypersurface X^3
+PASS N4 KR psi fails relation
+PASS N5 forbidden token
+PASS N5 division by variable
+PASS N6 label injection
+PASS N7 number field wrong minpoly a^2=3
+SELFTESTS PASSED 14/14

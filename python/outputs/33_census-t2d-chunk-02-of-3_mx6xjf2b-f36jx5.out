@@ -1,0 +1,23 @@
+T2d chunk 2/3: LINW5 has 22480 classes over C (390000 functions); this chunk 7493 classes (138550 functions), 260 of them LINW classes
+fibre test: 7463 classes (136054 functions) have some chi(F_c) != 1
+N1: 6 of the other classes (496 functions) have a critical point
+survivors: 24 classes (2000 functions), 6 of them LINW classes
+  new survivor: 2*t - 2*w*x - 2*x - y - 2*z; 80 functions
+  new survivor: t - 2*w*x - 2*x - y - 2*z; 80 functions
+  new survivor: -2*w*x - 2*x - y - 2*z; 80 functions
+  new survivor: -t - 2*w*x - 2*x - y - 2*z; 80 functions
+  new survivor: -2*t - 2*w*x - 2*x - y - 2*z; 80 functions
+  new survivor: 2*t - 2*w*x - 2*x - y - z; 80 functions
+  new survivor: -2*t - 2*w*x - 2*x - y - z; 80 functions
+  new survivor: 2*t - 2*w*x - 2*x - y; 40 functions
+  new survivor: -2*t - 2*w*x - 2*x - y; 40 functions
+  new survivor: t - 2*w*x - 2*x - 2*y - 2*z; 80 functions
+  new survivor: -t - 2*w*x - 2*x - 2*y - 2*z; 80 functions
+  new survivor: 2*t - 2*w*x - 2*x - 2*y - z; 80 functions
+  new survivor: t - 2*w*x - 2*x - 2*y - z; 80 functions
+  new survivor: -2*w*x - 2*x - 2*y - z; 80 functions
+  new survivor: -t - 2*w*x - 2*x - 2*y - z; 80 functions
+  new survivor: -2*t - 2*w*x - 2*x - 2*y - z; 80 functions
+  new survivor: t - 2*w*x - 2*x - 2*y; 40 functions
+  new survivor: -t - 2*w*x - 2*x - 2*y; 40 functions
+T2d chunk 2/3 PASS: 18 new classes survive N1 and the fibre test over C

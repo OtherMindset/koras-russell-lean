@@ -1,0 +1,13 @@
+Ptilde == a*xP + zP^2 + t^3: True
+(A) zeros of D: t^6 lies in the ideal (Ptilde, D(xP), D(yP), D(zP), D(uP)) ; so does (a(a-1))^2: True
+(A0) {t = 0, zP = 0, xP*yP = -1} lies in Fix: True
+(A1) {t = 0, xP = -zP^2, uP = zP*yP/2} lies in Fix: True ; a there = 1
+(B) a == 1 + XY + 2qZW + q^2 X W^2: True
+(B) D(W) == -Yq + W^2 q^3 + a(a-1)/2: True
+(B) D(X), D(Y), D(Z) are polynomials divisible by q: True
+(B) D(W) mod q == XY(1 + XY)/2 mod q: True
+    So, with no fixed points over q != 0 (part A, where t = q),
+    Fix(D on A^4) = {q = 0, XY(1 + XY) = 0}:
+     XY = -1 : ideal [X*Y + 1, Z**2]
+     X = 0 : ideal [X, Z**2]
+     Y = 0 : ideal [X - Z**2, Y]

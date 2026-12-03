@@ -1,0 +1,162 @@
+# N2 p=5: |X x A^1 (F_p)| = 625 = p^4; survivors so far 860
+# N2 p=7: |X x A^1 (F_p)| = 2401 = p^4; survivors so far 228
+# N2 p=11: |X x A^1 (F_p)| = 14641 = p^4; survivors so far 228
+# KR {x + x^2y + z^2 + t^3 = 0}: N2 survivors 228
+# KR {x + x^2y + z^2 + t^3 = 0}: N1 survivors 156
+-t - w*x - x - y - z
+-t + w*x - x - y - z
+-w*x - x - y - z
+w*x - x - y - z
+t - w*x - x - y - z
+t + w*x - x - y - z
+-t - w*x - x - y
+-t + w*x - x - y
+-w*x - x - y
+w*x - x - y
+t - w*x - x - y
+t + w*x - x - y
+-t - w*x - x - y + z
+-t + w*x - x - y + z
+-w*x - x - y + z
+w*x - x - y + z
+t - w*x - x - y + z
+t + w*x - x - y + z
+-t - w*x - x + y - z
+-t + w*x - x + y - z
+-w*x - x + y - z
+w*x - x + y - z
+t - w*x - x + y - z
+t + w*x - x + y - z
+-t - w*x - x + y
+-t + w*x - x + y
+-w*x - x + y
+w*x - x + y
+t - w*x - x + y
+t + w*x - x + y
+-t - w*x - x + y + z
+-t + w*x - x + y + z
+-w*x - x + y + z
+w*x - x + y + z
+t - w*x - x + y + z
+t + w*x - x + y + z
+-t - w*x - y - z
+-t - w*y - y - z
+-t + w*y - y - z
+-t + w*x - y - z
+-w*x - y - z
+-w*y - y - z
+w*y - y - z
+w*x - y - z
+t - w*x - y - z
+t - w*y - y - z
+t + w*y - y - z
+t + w*x - y - z
+-t - w*x - y
+-t - w*y - y
+-t + w*y - y
+-t + w*x - y
+-w*x - y
+w*x - y
+t - w*x - y
+t - w*y - y
+t + w*y - y
+t + w*x - y
+-t - w*x - y + z
+-t - w*y - y + z
+-t + w*y - y + z
+-t + w*x - y + z
+-w*x - y + z
+-w*y - y + z
+w*y - y + z
+w*x - y + z
+t - w*x - y + z
+t - w*y - y + z
+t + w*y - y + z
+t + w*x - y + z
+-t - w*y - z
+-t + w*y - z
+-w*y - z
+w*y - z
+t - w*y - z
+t + w*y - z
+-t - w*y
+-t + w*y
+t - w*y
+t + w*y
+-t - w*y + z
+-t + w*y + z
+-w*y + z
+w*y + z
+t - w*y + z
+t + w*y + z
+-t - w*x + y - z
+-t - w*y + y - z
+-t + w*y + y - z
+-t + w*x + y - z
+-w*x + y - z
+-w*y + y - z
+w*y + y - z
+w*x + y - z
+t - w*x + y - z
+t - w*y + y - z
+t + w*y + y - z
+t + w*x + y - z
+-t - w*x + y
+-t - w*y + y
+-t + w*y + y
+-t + w*x + y
+-w*x + y
+w*x + y
+t - w*x + y
+t - w*y + y
+t + w*y + y
+t + w*x + y
+-t - w*x + y + z
+-t - w*y + y + z
+-t + w*y + y + z
+-t + w*x + y + z
+-w*x + y + z
+-w*y + y + z
+w*y + y + z
+w*x + y + z
+t - w*x + y + z
+t - w*y + y + z
+t + w*y + y + z
+t + w*x + y + z
+-t - w*x + x - y - z
+-t + w*x + x - y - z
+-w*x + x - y - z
+w*x + x - y - z
+t - w*x + x - y - z
+t + w*x + x - y - z
+-t - w*x + x - y
+-t + w*x + x - y
+-w*x + x - y
+w*x + x - y
+t - w*x + x - y
+t + w*x + x - y
+-t - w*x + x - y + z
+-t + w*x + x - y + z
+-w*x + x - y + z
+w*x + x - y + z
+t - w*x + x - y + z
+t + w*x + x - y + z
+-t - w*x + x + y - z
+-t + w*x + x + y - z
+-w*x + x + y - z
+w*x + x + y - z
+t - w*x + x + y - z
+t + w*x + x + y - z
+-t - w*x + x + y
+-t + w*x + x + y
+-w*x + x + y
+w*x + x + y
+t - w*x + x + y
+t + w*x + x + y
+-t - w*x + x + y + z
+-t + w*x + x + y + z
+-w*x + x + y + z
+w*x + x + y + z
+t - w*x + x + y + z
+t + w*x + x + y + z
+T2 PASS: 156 survivors in LINW pass N2 (p=5,7,11) and N1

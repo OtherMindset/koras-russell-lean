@@ -1,0 +1,10 @@
+(1) weights of the monomials of F: [2, 4, 5, 6] ; top form: W**2*y**2 + t**3 + x**2*y
+    top form == x^2 y + y^2 W^2 + t^3: True
+(2) factor_list of the top form: (1, [(W**2*y**2 + t**3 + x**2*y, 1)])
+    y divides the constant term: True ; y^2 does not: True
+(3) Fhat(x, eta^3, W, eta*tau) == eta^3 * (x^2 + tau^3 + eta^3 W^2): True
+(4) ideal of Sing(T'): [x, W*eta**3, W**2*eta**2, tau**2]
+(5) T' restricted to eta = tau = 0: x**2 (so x = 0: a line, codimension 2)
+(6) exponents: [[2], [3], [3, 2]] ; some exponent equal to 1: False ; monomials containing a 2 with all exponents even: 1
+(7) Y_res singular-locus ideal: [1]
+(7) Y_z singular-locus ideal: [1]

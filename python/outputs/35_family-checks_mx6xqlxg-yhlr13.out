@@ -1,0 +1,28 @@
+x-family k=1: fibre x=e is a graph over (z,t): ok
+x-family k=2: fibre x=e is a graph over (z,t): ok
+x-family k=3: fibre x=e is a graph over (z,t): ok
+g = x - 2: fibre x = e is a graph over (z,t): ok
+  X n {x = 0} = {z^2 + t^3 = 0} x A^1_y: ok
+x-family: Jacobian rank at (y0,0,0) <= 1: ok
+l1 = al x + de t: x = -z^2 + O(z^4): ok
+  series solves the equation to O(z^6): ok
+l1 = al x + ga z: x = -t^3 + O(t^6): ok
+  series solves the equation to O(t^9): ok
+  S n {x != 0} is a graph (y solved): ok
+  d/dx = 1 on x = 0 (both): ok
+be != 0: fibre cubic = (z - ga e^2/(2be))^2 + t^3 + p t + k0: ok
+  4p^3 + 27k0^2 = e^2 B(e), B(0) = 27: ok
+  B constant only if al = ga = de = 0: ok
+  B(e) = (432*al**2*be**2*e**4 - 864*al*be**3*e**2 + 216*al*be*e**5*ga**2 + 432*be**4 - 216*be**2*e**3*ga**2 - 64*be*de**3*e**4 + 27*e**6*ga**4)/(16*be**4)
+be = 0, ga de != 0: x = 0 part is t^2 (t + de^2/ga^2) = 0: ok
+  smooth at the second line (d/dt != 0): ok
+S2: R o phi_lam = lam^6 R: ok
+S2: scaled function is z + t + (const) w y: ok
+al != 0: singular c-values are the roots of a nonzero polynomial: ok
+  closure meets W = 0 only at [1:0:0]: ok
+  closure smooth at [1:0:0]: ok
+d2 kills R: ok
+h = R - y (x^2 + s): ok
+d2(s) = 3 t^2 (x^2 + s)/y: ok
+(h d2)(s) = -3 t^2 (x^2 + s)^2 + R*(...): ok
+ALL CHECKS PASSED

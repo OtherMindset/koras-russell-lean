@@ -1,0 +1,7 @@
+T2d chunk 1/3: LINW5 has 22480 classes over C (390000 functions); this chunk 7493 classes (146876 functions), 268 of them LINW classes
+fibre test: 7486 classes (146236 functions) have some chi(F_c) != 1
+N1: 2 of the other classes (160 functions) have a critical point
+survivors: 5 classes (480 functions), 3 of them LINW classes
+  new survivor: -2*t - 2*w*y - 2*y - z; 80 functions
+  new survivor: -t - 2*w*y - 2*y - 2*z; 80 functions
+T2d chunk 1/3 PASS: 2 new classes survive N1 and the fibre test over C

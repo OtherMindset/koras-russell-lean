@@ -1,0 +1,3 @@
+# alphabet RUSSELL-A1: 40 letters, built and checked
+T1 FAIL-X: no word of length <= 1 in alphabet RUSSELL-A1 (40 letters) (40 words)
+T1 FAIL-X: no word of length <= 2 in alphabet RUSSELL-A1 (40 letters) (1600 words)

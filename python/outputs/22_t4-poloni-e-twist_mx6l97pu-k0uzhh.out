@@ -1,0 +1,9 @@
+(i) R(x,y,z,t) = 0 identically on L0: True
+    P~ = R in Poloni's coordinates: True
+(ii) zP = -(yP t^3 + a(a-1))/c on L0: True
+     X a t^2 = zP^2 + t^3 on L0: True
+     X = ((yP t^3 + a(a-1))^2/c^2 + t^3)/(a t^2) on L0: True
+     Laurent expansion of X in t over K = C(a,c,yP): (A*(A - 1)**2/C**2)*t^-2 + ((2*A**2*YP - 2*A*YP + C**2)/(A*C**2))*t^1 + (YP**2/(A*C**2))*t^4
+     t^-2 coefficient: A*(A - 1)**2/C**2 | nonzero: True
+(iii) orders along q' = 0: {'X': -2, 'Y': -2, 'Z': -2, 'w': -2}
+T4 FAIL: X has nonzero t^-2 coefficient a(a-1)^2/c^2 over K = C(a,c,yP), so X is not in K[t]; by the hand argument no LND of C[A^4] has the invariant field of E

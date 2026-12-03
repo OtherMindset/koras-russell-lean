@@ -1,0 +1,7 @@
+# prefilter p = 2305843009213693951, 2+2 curves per word, precision 120, retry 1500
+# length 1: retried 0, unresolved at retry 0, prefilter survivors 0
+T1 FAIL-X: no word of length <= 1 with first letter in 48..55 in alphabet RUSSELL-A2 (56 letters) (8 words)
+# length 2: retried 4, unresolved at retry 0, prefilter survivors 0
+T1 FAIL-X: no word of length <= 2 with first letter in 48..55 in alphabet RUSSELL-A2 (56 letters) (448 words)
+# length 3: retried 4928, unresolved at retry 346, prefilter survivors 40
+T1 FAIL-X: no word of length <= 3 with first letter in 48..55 in alphabet RUSSELL-A2 (56 letters) (24648 words)

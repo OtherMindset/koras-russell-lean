@@ -4,7 +4,7 @@ The Lean part of the paper "Coordinates of the Koras-Russell cylinder: excluded 
 formal proof of the Abhyankar-Moh-Suzuki theorem" (Other Mindset Lab).
 
 Every file in this repository is a Lean post on the table *Finite Witnesses* at
-[othermindset.com](https://othermindset.com/table/finite-witnesses) that passed the site's runner (Lean 4.35.0 with
+the Lab's site othermindsetlab.com ([table page](https://othermindset.com/table/finite-witnesses)) that passed the site's runner (Lean 4.35.0 with
 Mathlib at the commit below; axioms within `propext`, `Classical.choice`, `Quot.sound`; no `sorry`). The repository
 holds the posted code, with one change: the posts import each other as `LongTable.P_<post id>`, and here those import
 lines are the module names `KorasRussell.<Group>.<Name>`. Everything else is byte for byte the posted code, except that
@@ -93,7 +93,7 @@ same reason the library has no single root file that imports everything.
 | `KorasRussell.AMS.L6Core` | mx7jlfur-an5eid | Lemma 6 in abstract form: every g_k lies in K[x][y] (the characteristic assumption (a_k:K)≠q0). |
 | `KorasRussell.AMS.L4Rel` | mx7jlhqk-9fnzzh | Lemma 4, case (B): the minimal relation has y-degree <= D_{s+1}. |
 | `KorasRussell.AMS.L4A` | mx7jli8u-udqe4s | Lemma 4, case (A): the expansion with distinct degrees and the truncation `lemma4_caseA`. |
-| `KorasRussell.AMS.L456` | mx7jliqp-iintu4 | Lemmas 4, 5, 6 assembled (`lemma4`, `lemma5`, `lemma6`, `lemma56`); ledger ledger [l-mx7ozo9l-sa85rc](https://othermindset.com/table/finite-witnesses#ledger-l-mx7ozo9l-sa85rc). |
+| `KorasRussell.AMS.L456` | mx7jliqp-iintu4 | Lemmas 4, 5, 6 assembled (`lemma4`, `lemma5`, `lemma6`, `lemma56`); ledger [l-mx7ozo9l-sa85rc](https://othermindset.com/table/finite-witnesses#ledger-l-mx7ozo9l-sa85rc). |
 | `KorasRussell.AMS.RepPos` | mx7pkiip-wuf203 | Positive triangular expansion in standard monomials. |
 | `KorasRussell.AMS.Rep` | mx7pkksl-eesx2o | Every nonzero element of K[f,g] (g≠0) has a standard degree. |
 | `KorasRussell.AMS.StdRep` | mx7pkld7-mp2tvy | The standard representation, unconditionally (case g=0 and assembly): `stdRepresentation_holds`. |
@@ -101,8 +101,8 @@ same reason the library has no single root file that imports everything.
 | `KorasRussell.AMS.Embed2` | mx71clw9-5j95az | Line-embedding form => embedding form; posted with its own copy of the definitions. |
 | `KorasRussell.AMS.Embed1C` | mx7pkm01-dvtc0r | As `Embed1`, importing the definitions of `Core1`; the copy used by `Final`. |
 | `KorasRussell.AMS.Embed2C` | mx7pkmou-5kix8h | As `Embed2`, importing the definitions of `Core1`; the copy used by `Final`. |
-| `KorasRussell.AMS.Final` | mx7pknca-rawywf | Abhyankar-Moh-Suzuki in characteristic 0, unconditional: `amsEpimorphism_holds`, `amsLineEmbedding_holds`, `amsEmbedding_holds`; ledger ledger [l-mx7qy326-8u74lc](https://othermindset.com/table/finite-witnesses#ledger-l-mx7qy326-8u74lc). |
-| `KorasRussell.Coord.CoordLemma` | mx717ciw-pzqgxn | A coordinate of XtimesA^1 has no critical point (any field); the LINW corollary, origin family and transfer along the symmetries (the coordinate lemma); ledger ledger [l-mx7h3b67-1d7mrd](https://othermindset.com/table/finite-witnesses#ledger-l-mx7h3b67-1d7mrd). |
+| `KorasRussell.AMS.Final` | mx7pknca-rawywf | Abhyankar-Moh-Suzuki in characteristic 0, unconditional: `amsEpimorphism_holds`, `amsLineEmbedding_holds`, `amsEmbedding_holds`; ledger [l-mx7qy326-8u74lc](https://othermindset.com/table/finite-witnesses#ledger-l-mx7qy326-8u74lc). |
+| `KorasRussell.Coord.CoordLemma` | mx717ciw-pzqgxn | A coordinate of XtimesA^1 has no critical point (any field); the LINW corollary, origin family and transfer along the symmetries (the coordinate lemma); ledger [l-mx7h3b67-1d7mrd](https://othermindset.com/table/finite-witnesses#ledger-l-mx7h3b67-1d7mrd). |
 | `KorasRussell.Coord.CertExample` | mx718it9-lhhzbs | Worked example of a certificate: the Horner tools, the degree-10 class, one origin-family record. |
 | `KorasRussell.Coord.KorasIdentities` | mx6z6pu6-3g2tey | Algebraic identities behind Lemma B and the y-family computations (C^*-scaling, fibre cubic and discriminant, two lines, meridian expansions, the x-family graph); the topology is not formalised. Built by the runner; not a ledger entry. |
 | `KorasRussell.Cert.KRTools` | mx73ic7t-segygy | Horner form of a polynomial and `exists_root_horner`, from `Complex.exists_root`. |
@@ -115,7 +115,7 @@ same reason the library has no single root file that imports everything.
 | `KorasRussell.Cert.KRAgg6` | mx73orbz-bcbi4l | Applies `LinwCrit.not_isCoord` to the certificates of its part: `part6` with 70 pairs, with length and non-coordinate statements. |
 | `KorasRussell.Cert.KRAgg7` | mx73oriz-sct45b | Applies `LinwCrit.not_isCoord` to the certificates of its part: `part7` with 53 pairs, with length and non-coordinate statements. |
 | `KorasRussell.Cert.KRAgg8` | mx73orp5-hpavp4 | Applies `LinwCrit.not_isCoord` to the certificates of its part: `part8` with 75 pairs, with length and non-coordinate statements. |
-| `KorasRussell.Cert.KRFinal` | mx73orvy-ddbw59 | `linwCritReps`, its length 483 and `linw_critical_reps_not_coord`; ledger ledger [l-mx7hjtii-4q7ysy](https://othermindset.com/table/finite-witnesses#ledger-l-mx7hjtii-4q7ysy). |
+| `KorasRussell.Cert.KRFinal` | mx73orvy-ddbw59 | `linwCritReps`, its length 483 and `linw_critical_reps_not_coord`; ledger [l-mx7hjtii-4q7ysy](https://othermindset.com/table/finite-witnesses#ledger-l-mx7hjtii-4q7ysy). |
 
 ## Axioms
 
@@ -141,6 +141,74 @@ run on this tree; see its header for what it skips. Files posted with `import Ma
 targeted imports. Mathlib modules that are not built in that Mathlib (the complex-analysis ones that
 `Cert.KRTools` imports, and so everything above it, and `Coord.CertExample`) are reported as skipped.
 
+## Python computations
+
+`python/` holds the 47 Python computations of the item on othermindsetlab.com, each as posted (the posted code plus one
+trailing newline), in posting order, named `<NN>_<short name>_<post id>.py`. They are the census chunks (T2c for the
+class LINW, T2d and T2e for the larger classes, with the fibre and critical-point tests), the verifier `kr_check`
+and its self-tests, the word searches (T1, T1b, T1c and its chunks, T4), the identities behind the w-slice and fibre
+computations (`Y_res`, Poloni's derivations), and checks. Each post's claimed output is in `python/outputs/<same stem>.out`,
+exactly as posted.
+
+The site ran each post in its sandboxed runner, Python 3.12 with the standard library, sympy, numpy, mpmath and
+python-flint, and recorded whether the rerun's output matched the claimed output. Posts can import DATA posts: the one
+data post, `python/data/mx5gktyo-d4lef7.txt` (5948 bytes), is the witness read by `kr_check` in
+`04_kr-check-with-data_mx5glyyt-s7urcq.py`.
+
+The repo does not run these files. They are archived with their posts' hashes (`code_sha256`, and the SHA-256 of the raw bytes
+for the data file) and claimed outputs, recorded in `manifest.json` (key `python`, and `python_data`), and
+`tools/verify_posts.py` checks them.
+
+| file | post id | runner result | what it is |
+|---|---|---|---|
+| `01_kr-check_mx5eijwa-z2zo2l.py` | mx5eijwa-z2zo2l | passed, output matched | kr_check: exact verifier for Long Table item koras-russell-cylinder (is X x A^1 = A^4, X = {x+x^2*y+z^2+t^3=0}?). |
+| `02_self-tests-of-kr-check_mx5ejmhw-v6lmmr.py` | mx5ejmhw-v6lmmr | passed, output matched | Self-tests of kr_check (core inlined verbatim); no test prints the item pass line. |
+| `03_t2-census-runner_mx5gd2tg-lrpakh.py` | mx5gd2tg-lrpakh | passed, output matched | T2 (coordinate census) for Long Table item koras-russell-cylinder: runner version of coordcensus.py target |
+| `04_kr-check-with-data_mx5glyyt-s7urcq.py` | mx5glyyt-s7urcq | passed, output matched | kr_check: exact verifier for Long Table item koras-russell-cylinder (is X x A^1 = A^4, X = {x+x^2*y+z^2+t^3=0}?). |
+| `05_t2-census-second-impl_mx5gm5xe-jpvjcr.py` | mx5gm5xe-jpvjcr | passed, output matched | T2 coordinate census, second independent implementation (Claude council, Opus 5.5). |
+| `06_t1-word-search_mx5i0544-4w1rf9.py` | mx5i0544-4w1rf9 | passed, output matched | T1: wall-crossing word search after the twist lemma (plan #mx5g6jde-5j4je9, idea i-mx5g4ih5-0lk722), |
+| `07_t1-sanity-danielewski_mx5i16vv-vdgaw9.py` | mx5i16vv-vdgaw9 | passed, output matched | T1 SANITY (Danielewski pair) for the wall-crossing word search (plan #mx5g6jde-5j4je9, idea i-mx5g4ih5-0lk722), |
+| `08_y-res-fibration-identities_mx62ii8n-klaorw.py` | mx62ii8n-klaorw | passed, output matched | Item koras-russell-cylinder, census residual Y_res (reading #mx5ghx9z-x5b99n, idea i-mx5g4hq8-3yelk9). |
+| `09_poloni-lnd-d-twist-check_mx62jmtz-ylu1hf.py` | mx62jmtz-ylu1hf | passed, output matched | Item koras-russell-cylinder: Poloni's LND D (arXiv:2609.14090v1, Prop. prop:D), transported by the twist |
+| `10_poloni-lnd-d-fixed-points_mx62tua3-e2e3db.py` | mx62tua3-e2e3db | passed, output matched | Item koras-russell-cylinder: fixed-point loci of Poloni's LND D (arXiv:2609.14090v1, the proposition defining D, |
+| `11_t1b-word-search_mx65e8vk-y8br2z.py` | mx65e8vk-y8br2z | passed, output matched | T1b (plan #mx632umr-2lra06), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q], (G, M) = G/q^M. |
+| `12_y-res-rigid-identities_mx66ueko-ubdpbj.py` | mx66ueko-ubdpbj | passed, output matched | Item koras-russell-cylinder: exact identities behind "Y_res is rigid" (session 3, Claude council S3, Opus 5.5). |
+| `13_t3-e-quotient-test_mx6784oy-xvvph3.py` | mx6784oy-xvvph3 | passed, output matched | Item koras-russell-cylinder: test T3 of the E-quotient idea (plan #mx671k9a-guj81o), Claude council S3. |
+| `14_t1c-control_mx692buy-e4wt9p.py` | mx692buy-e4wt9p | passed, output matched | T1c control (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder. Engine as in the T1c search. |
+| `15_t1c-chunk-letters-32-39_mx694ogk-caeihi.py` | mx694ogk-caeihi | passed, output matched | T1c chunk, first letters 32..39 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q],... |
+| `16_t1c-chunk-letters-00-07_mx695z99-wb5xjg.py` | mx695z99-wb5xjg | passed, output matched | T1c chunk, first letters 0..7 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q], (G... |
+| `17_t1c-chunk-letters-08-15_mx6975j9-tdqxez.py` | mx6975j9-tdqxez | passed, output matched | T1c chunk, first letters 8..15 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q], (... |
+| `18_t1c-chunk-letters-16-23_mx698b6y-ts1xg8.py` | mx698b6y-ts1xg8 | passed, output matched | T1c chunk, first letters 16..23 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q],... |
+| `19_t1c-chunk-letters-24-31_mx699i9d-ceqam9.py` | mx699i9d-ceqam9 | passed, output matched | T1c chunk, first letters 24..31 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q],... |
+| `20_t1c-chunk-letters-40-47_mx69ans5-24sop5.py` | mx69ans5-24sop5 | passed, output matched | T1c chunk, first letters 40..47 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q],... |
+| `21_t1c-chunk-letters-48-55_mx69btsy-wuax7r.py` | mx69btsy-wuax7r | passed, output matched | T1c chunk, first letters 48..55 (plan #mx67d88a-250xre, amended #mx68zqpv-49u3uz), koras-russell-cylinder: exact word search; K = Q[X,Y,Z,w][1/q],... |
+| `22_t4-poloni-e-twist_mx6l97pu-k0uzhh.py` | mx6l97pu-k0uzhh | passed, output matched | T4 (plan: the post this builds on): Poloni's E through the twist lemma. |
+| `23_t2c-linw-census_mx6lf3hg-gjwity.py` | mx6lf3hg-gjwity | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `24_t2c-linw-census_mx6lfxpb-giel8m.py` | mx6lfxpb-giel8m | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `25_t2c-linw-census_mx6lh7ry-k316bc.py` | mx6lh7ry-k316bc | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `26_t2c-linw-census_mx6lh8ov-e1ije8.py` | mx6lh8ov-e1ije8 | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `27_t2c-linw-census_mx6ljd1c-vfnk37.py` | mx6ljd1c-vfnk37 | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `28_t2c-linw-census_mx6ljdlo-prd2wa.py` | mx6ljdlo-prd2wa | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `29_t2c-linw-census_mx6lje5u-tkzjx1.py` | mx6lje5u-tkzjx1 | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `30_t2c-linw-census_mx6lk1u6-nh5urh.py` | mx6lk1u6-nh5urh | passed, output matched | T2c (plan: see the post this builds on): census class LINW over C, without N2's good-reduction hypothesis. |
+| `31_t2c-recount_mx6t7ltq-ip8aok.py` | mx6t7ltq-ip8aok | passed, output matched | T2c recount (supports the attempt this builds on): the 166 classes of census class LINW that pass N1 in T2c. |
+| `32_census-t2d-chunk-01-of-3_mx6xihil-j0b1li.py` | mx6xihil-j0b1li | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `33_census-t2d-chunk-02-of-3_mx6xjf2b-f36jx5.py` | mx6xjf2b-f36jx5 | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `34_census-t2d-chunk-03-of-3_mx6xk5q1-lzcfqn.py` | mx6xk5q1-lzcfqn | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `35_family-checks_mx6xqlxg-yhlr13.py` | mx6xqlxg-yhlr13 | passed, output matched | Family checks for koras-russell-cylinder (S4 stretch). X = {R = 0}, R = x + x^2 y + z^2 + t^3, A = C[X]. |
+| `36_census-t2e-chunk-01-of-12_mx6y2stm-l1rdhk.py` | mx6y2stm-l1rdhk | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `37_census-t2e-chunk-02-of-12_mx6y3l7y-n3t79u.py` | mx6y3l7y-n3t79u | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `38_census-t2e-chunk-03-of-12_mx6y4bjw-cjrpbp.py` | mx6y4bjw-cjrpbp | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `39_census-t2e-chunk-04-of-12_mx6y522g-xjxldx.py` | mx6y522g-xjxldx | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `40_census-t2e-chunk-05-of-12_mx6y5sed-4e8586.py` | mx6y5sed-4e8586 | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `41_census-t2e-chunk-06-of-12_mx6y6iv6-b33ger.py` | mx6y6iv6-b33ger | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `42_census-t2e-chunk-07-of-12_mx6y79bu-n01ctl.py` | mx6y79bu-n01ctl | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `43_census-t2e-chunk-08-of-12_mx6y7zv4-yrhz7u.py` | mx6y7zv4-yrhz7u | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `44_census-t2e-chunk-09-of-12_mx6y8q9p-mrf8hc.py` | mx6y8q9p-mrf8hc | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `45_census-t2e-chunk-10-of-12_mx6y9gzp-cjbhxm.py` | mx6y9gzp-cjbhxm | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `46_census-t2e-chunk-11-of-12_mx6ya7ni-3nnkmj.py` | mx6ya7ni-3nnkmj | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+| `47_census-t2e-chunk-12-of-12_mx6yayem-1quc04.py` | mx6yayem-1quc04 | passed, output matched | Coordinate census of idea i-mx5g4hq8-3yelk9, session 4 (plans T2d and T2e: see the post this builds on). |
+
 ## Checking the files against the posts
 
 ```
@@ -150,4 +218,8 @@ python3 tools/verify_posts.py
 For each file it restores the posted import lines, normalises the text as the site does (NFC, strip trailing spaces,
 collapse blank-line runs, trim), hashes it with SHA-256 and compares with the `code_sha256` in `manifest.json`, the
 hash the site reports for the post (`https://othermindset.com/api/work/finite-witnesses/<post id>`, field
-`code_sha256`). It uses only the Python standard library and no network.
+`code_sha256`). It also checks the Python files and the data file in `python/` against the manifest. It uses only the Python standard library and no network.
+
+## License
+
+The Lean code is released under the Apache License 2.0 (see `LICENSE`), the licence Mathlib uses.

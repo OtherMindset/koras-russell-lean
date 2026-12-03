@@ -1,0 +1,29 @@
+(i) ker E = C[a, c, y]
+  (E) E(P) = 0, E(a) = E(c) = E(y) = 0, E(t) = a*c: True
+  (a) c*z + y*t^3 + a*(a - 1) = y*P, x*a = P - z^2 - t^3, 2*a*u = z*y - c: True
+  (b) (P, a) and (P, c) contain no nonzero polynomial in (c, y), resp. (a, y): True
+  (c) not computed; the plan's argument: f in ker E gives a^i c^j f = g in C[a,c,y]; if i > 0 then g is in aB,
+      so a | g in C[a,c,y] by (b); cancel and repeat, then c. So ker E = C[a, c, y]
+(ii) fixed points of E on Y: four irreducible surfaces (types by the parametrizations named)
+  F1 {z = t = 0, xy = -1}, u free: C* x A^1 ; E vanishes on it: True
+  F2 {t = 0, x = -z^2, 2u = zy}: A^2 (y, z) ; E vanishes on it: True
+  F3 {y = u = 0, x = -z^2 - t^3}: A^2 (z, t) ; E vanishes on it: True
+  F4 {y = 0, 2zu = -1, z^2 + t^3 = 0}, x free: C* x A^1 ; E vanishes on it: True
+  Fix(E) lies in F1 u F2 u F3 u F4 (all 81 products in the radical): True
+   F1 meets F2 : empty
+   F1 meets F3 : empty
+   F1 meets F4 : empty
+   F2 meets F3 : [x + z**2, y, t, u]
+   F2 meets F4 : empty
+   F3 meets F4 : empty
+(iii) fibres of (a, c, y) over {ac = 0}; a0, c0, y0 generic (Groebner bases over QQ(a0, c0, y0));
+      descriptions over the algebraic closure, for a0 != 0, 1, c0 != 0, y0 != 0
+  a = 0, c = c0, y = y0: three disjoint reduced lines (t^3 = -c0^2/y0^2, z = c0/y0, y0 x + 2zu = -1) : True
+  a = 0, c = c0, y = 0: empty : True
+  c = 0, a = a0, y = y0: three disjoint reduced lines (t^3 = -a0(a0-1)/y0, 2 a0 u = z y0, a0 x = -z^2 - t^3) : True
+  c = 0, a = 1, y = y0: one line of multiplicity 3 (t^3 = 0, 2u = z y0, x = -z^2) : True
+  c = 0, a = a0, y = 0: empty : True
+  c = 0, a = 1, y = 0: a reduced plane A^2 (u = 0, x = -z^2 - t^3; z, t free) : True
+  a = c = 0, y = y0: one line of multiplicity 3 (z = 0, t^3 = 0, y0 x = -1; u free) : True
+  a = c = 0, y = 0: a reduced surface C* x A^1 (z^2 + t^3 = 0, 2zu = -1; x free) : True
+T3 PASS: ker E = C[a,c,y]; fixed-point and degenerate fibre tables written

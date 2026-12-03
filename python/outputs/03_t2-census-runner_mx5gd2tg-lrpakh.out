@@ -1,0 +1,32 @@
+class LINW: 6480 functions
+after N2 at p=5: 860 survivors
+after N2 at p=7: 228 survivors
+after N2 at p=11: 228 survivors
+survivors with w*x term (l1 = +-x): 108, of which with y in l0: 108
+survivors with w*y term (l1 = +-y): 48, of which l0 involves only one of z, t (besides y): 24
+other survivors: 0
+  survivor: -t - w*y - y - z
+  survivor: -t + w*y - y - z
+  survivor: t - w*y - y - z
+  survivor: t + w*y - y - z
+  survivor: -t - w*y - y + z
+  survivor: -t + w*y - y + z
+  survivor: t - w*y - y + z
+  survivor: t + w*y - y + z
+  survivor: -t - w*y - z
+  survivor: -t + w*y - z
+  survivor: t - w*y - z
+  survivor: t + w*y - z
+  survivor: -t - w*y + z
+  survivor: -t + w*y + z
+  survivor: t - w*y + z
+  survivor: t + w*y + z
+  survivor: -t - w*y + y - z
+  survivor: -t + w*y + y - z
+  survivor: t - w*y + y - z
+  survivor: t + w*y + y - z
+  survivor: -t - w*y + y + z
+  survivor: -t + w*y + y + z
+  survivor: t - w*y + y + z
+  survivor: t + w*y + y + z
+T2 PASS: 156 survivors in LINW pass N2 (p=5,7,11) and N1

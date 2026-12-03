@@ -1,0 +1,7 @@
+(1) R(z = yW - t) == equation of Y_res: True
+(2) Y_res smooth: True
+(3) Y^c at y = 0: True
+(4) Y^c at y = b, W = (z + t - c)/b, equals S_b: True
+(5) 4b*S_b == U*V - (1 - 4b t^3): True
+(6) discriminant in t of 1 - 4b t^3: -432*b**2
+(7) R at y = 0 is linear in x: True ; R at y = b is S_b: True

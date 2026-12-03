@@ -1,0 +1,3 @@
+# (a) letter check, point maps vs exact images at 3 random points over F_p, 56 letters: mismatches 0
+# (b) words of length <= 2 in RUSSELL-A2, size cap 300000: {'words': 3136, 'fwd_rej': 3136, 'inv_rej': 3136, 'fwd_pass': 0, 'inv_pass': 0, 'fwd_undec': 2014, 'inv_undec': 1288, 'fwd_viol': 0, 'inv_viol': 0}
+T1c CONTROL OK

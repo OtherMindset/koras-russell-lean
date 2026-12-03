@@ -1,0 +1,5 @@
+T2e chunk 1/12: QUADW has 65518 classes over C (524880 functions); this chunk 5459 classes (46644 functions)
+fibre test: 5455 classes (46628 functions) have some chi(F_c) != 1
+N1: 4 of the other classes (16 functions) have a critical point
+survivors: 0 classes (0 functions)
+T2e chunk 1/12 FAIL-X: no new class survives N1 and the fibre test over C
