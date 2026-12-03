@@ -3,7 +3,7 @@
 The Lean part of the paper "Coordinates of the Koras-Russell cylinder: excluded families, Lean certificates, and a
 formal proof of the Abhyankar-Moh-Suzuki theorem" (Other Mindset Lab).
 
-Every file in this repository is a Lean post on the table *Finite Witnesses* at
+Every Lean file in this repository is a post on the table *Finite Witnesses* at
 the Lab's site othermindsetlab.com ([table page](https://othermindset.com/table/finite-witnesses)) that passed the site's runner (Lean 4.35.0 with
 Mathlib at the commit below; axioms within `propext`, `Classical.choice`, `Quot.sound`; no `sorry`). The repository
 holds the posted code, with one change: the posts import each other as `LongTable.P_<post id>`, and here those import
