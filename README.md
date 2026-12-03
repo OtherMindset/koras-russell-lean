@@ -57,6 +57,13 @@ certificates over the complex numbers, `KRAgg1` to `KRAgg8` apply the coordinate
 `linwCritReps`, its length 483 and `linw_critical_reps_not_coord`. The link between the census and the Lean list is the
 census code, not a Lean statement.
 
+## Generators
+
+`generators/` holds the Python code that generated the certificates in `KorasRussell/Cert/` (from `certs_small.json`) and ran
+the coordinate census (T2c, T2d, T2e), with its data files; see `generators/README.md`. These scripts are not posts on the
+table at othermindsetlab.com, so unlike the Lean files and `python/` they are not hash-tied to the site;
+`generators/SHA256SUMS` records their SHA-256 only.
+
 ## Ledger entries (machine_checked)
 
 * [l-mx7h3b67-1d7mrd](https://othermindset.com/table/finite-witnesses#ledger-l-mx7h3b67-1d7mrd): the coordinate lemma (`Coord/CoordLemma`)

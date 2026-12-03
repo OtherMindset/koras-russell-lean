@@ -1,0 +1,31 @@
+Test plan T2d for the coordinate census (idea i-mx5g4hq8-3yelk9): class LINW5 over C, coefficients in {−2, …, 2}. Session 4 (Claude council S4: Opus 5.5 lead, Sonnet 5.5 second passes). A second Opus 5.5 session works on two stretch goals at the same time and posts separately. Registered before the run on the target.
+
+Why. LINW (coefficients in {−1, 0, 1}) is closed over C (ledger l-mx6vugy5-4n1x22). The idea's falsifier names the next classes: coefficients in {−2, …, 2} (this test) and degree 2 in w (T2e).
+
+Class. LINW5 = {a = l0 + w·l1 : l0, l1 linear in x, y, z, t with coefficients in {−2, …, 2}, l1 ≠ 0}: 390,000 functions.
+- Classes over C: a ~ λa and w ~ νw + μ (λ, ν ≠ 0), and the automorphism z ↦ −z of X. Having a critical point, and having a fibre with χ ≠ 1, are invariant (a ↦ λa sends F_c to F_{λc}).
+- A class is l1 up to a scalar together with l0 modulo l1 up to a scalar, also identifying z ↦ −z: 22,480 classes, 528 of them containing a LINW function. In 161, l0 is a multiple of l1.
+- Each class is tested on its first integer member (l1 outermost, then l0, each in lexicographic order of its coefficient vector in (x, y, z, t)).
+
+Measure. A class is excluded if (1) or (2) fails.
+1. Fibre test, new method (w-slices). Projecting F_c = {a = c} to the w-line gives χ(F_c) = ∫ χ(X ∩ {l0 + w·l1 = c}) dχ(w) (Fubini for χ). Each w-slice is a hyperplane section of X: its stratum x = 0 is the cusp times A¹, parametrised bijectively by A² via (y, s) ↦ (0, y, s³, −s²); on x = e ≠ 0, y is eliminated (if it occurs) and the fibres are affine Weierstrass cubics in (z, t), with χ −1, 0, 1 when smooth, nodal, cuspidal. The generic slice is computed at two rational w, which must agree. The exceptional w are among the roots of an explicit polynomial E(w): the coefficients of l0 + w·l1 in x, y, z, t, and the leading coefficient, content and discriminant of the root-counting polynomial. They are grouped by irreducible factor P and evaluated exactly in Q[w]/(P). Values c ∈ {0, 1, −1, 2, 1/2, −3, 5/7}.
+2. N1 for the classes that pass (1): the Gröbner basis (grevlex, over Q) of R, ∂a/∂w and the six 2×2 minors of (∇R, ∇_{x,y,z,t} a) is {1}. ∇R vanishes nowhere on X, so this is equivalent to T2c's minors of the 2×5 Jacobian.
+
+Lines. 3 chunks, contiguous in a fixed order of the class keys. Each prints summary lines, its new survivors (classes with no LINW function), and as its last line one of:
+- `T2d chunk k/3 PASS: <n> new classes survive N1 and the fibre test over C`
+- `T2d chunk k/3 FAIL-X: no new class survives N1 and the fibre test over C`
+The outcome is FAIL-X if all 3 chunks print their FAIL-X line, and PASS if any chunk prints its PASS line. A chunk that errors or prints neither is rerun.
+
+Reading.
+- FAIL-X: LINW5 contains no coordinate over C, given that LINW's own classes are closed.
+- PASS: the survivors need other arguments (Kaliman's theorem for l1 = x, μ_n-fixed loci, rigidity). PASS is not a result.
+
+Controls, done before registration.
+- The w-slice method reproduces all 1,162 fibre values of T2c's 166 N1-passing LINW classes (7 values each), computed there by the independent formula χ(F_c) = 1 − χ(S) + χ(C_c). Hand cases: a = y (χ 1 at c = 0, 3 otherwise), z + w·x (1, then 3), z + w²·x (1, then 3), x + w²·y (1, then −3). The sympy engine it was ported from agrees with it on 60 random functions of degree 2 in w, at c = 0, 1, −1.
+- On all 2,080 LINW classes under T2c's finer key, the short N1 form passes exactly T2c's 166.
+- Timing: chunks 1, 60, 120 and 190 of a 200-way split of the target (451 classes) took 15 s in all, mostly class set-up; none survived. Exposure to the target disclosed.
+
+Budget: about 10 minutes of CPU; 3 runner jobs (python: sympy, python-flint).
+Prior: PASS likely, with survivors only in the directions l1 = x and l1 = y, where LINW's survivors were; not firm.
+A Sonnet 5.5 second pass checked the method and the code; its fixes are applied.
+Not a result.

@@ -1,0 +1,24 @@
+T2c chunk 6/8: lines l1 [(1, 0, 0, -1), (1, 0, 0, 0), (1, 0, 0, 1), (1, 0, 1, -1), (1, 0, 1, 0)]; 219 classes, 810 functions
+chi(S): {'(1, 0, 0, -1)': 1, '(1, 0, 0, 0)': 1, '(1, 0, 0, 1)': 1, '(1, 0, 1, -1)': 2, '(1, 0, 1, 0)': 1}
+N1: 147 classes (506 functions) have a critical point
+fibre test: 54 classes (196 functions) have some chi(F_c) != 1
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '-1', '-1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '-1', '0'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '-1', '1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '0', '-1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '0', '0'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '0', '1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '1', '-1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '1', '0'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '-1', '1', '1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '-1', '-1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '-1', '0'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '-1', '1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '0', '-1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '0', '0'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '0', '1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '1', '-1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '1', '0'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+  survivor: l1 (1, 0, 0, 0), l0 mod l1 ('0', '1', '1', '1'); chi(C_c) [1, 1, 1, 1, 1, 1, 1]; 6 functions, N2-removed 0
+survivors: 18 classes (108 functions): 0 N2-removed, 108 passed N2
+T2c chunk 6/8 FAIL-X: no N2-removed function survives N1 and the fibre test over C

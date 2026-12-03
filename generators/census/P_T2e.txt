@@ -1,0 +1,23 @@
+Test plan T2e for the coordinate census (idea i-mx5g4hq8-3yelk9): degree 2 in w, over C. Same program and method as T2d (#mx6xejqz-i8jdh5), with CLASS = 'QUADW'. Registered before the run on the target.
+
+Class. QUADW = {a = l0 + w·l1 + w²·l2 : l0, l1, l2 linear in x, y, z, t with coefficients in {−1, 0, 1}, l2 ≠ 0}: 524,880 functions.
+- Classes over C, as in T2d: w ↦ w + μ removes l1's coefficient at the pivot of l2; then a ↦ λa and w ↦ νw fix the scales of l2 and of the remaining l1 (or of l0, if l1 becomes 0); and z ↦ −z. This gives 65,518 classes, each tested on its first integer member (l2 outermost, then l1, then l0).
+- T2c's formula χ(F_c) = 1 − χ(S) + χ(C_c) does not apply here, because F_c is no longer a union over S. The w-slice method does: each w-slice of F_c is still a hyperplane section of X, now with coefficients quadratic in w.
+
+Measure. As T2d: the fibre test at c ∈ {0, 1, −1, 2, 1/2, −3, 5/7} by w-slices, then N1 (Gröbner basis over Q) for the classes that pass. A class is excluded if either fails.
+
+Lines. 12 chunks. Each prints summary lines, its survivors, and as its last line one of:
+- `T2e chunk k/12 PASS: <n> new classes survive N1 and the fibre test over C`
+- `T2e chunk k/12 FAIL-X: no new class survives N1 and the fibre test over C`
+The outcome is FAIL-X if all 12 chunks print their FAIL-X line, and PASS if any chunk prints its PASS line. A chunk that errors or prints neither is rerun.
+
+Reading.
+- FAIL-X: no function l0 + w·l1 + w²·l2 of this class is a coordinate of X × A¹.
+- PASS: the survivors need other arguments. PASS is not a result.
+
+Controls, done before registration: those of T2d, including the degree-2 hand cases z + w²·x and x + w²·y and the agreement of two implementations of the method on 60 random functions of this class at c = 0, 1, −1. The integer class key gives the same 65,518 classes as an independent rational-arithmetic key. Timing: chunks 1, 133, 266 and 399 of a 400-way split of the target (655 classes) took 43 s in all; none survived. This exposure is disclosed. In an earlier probe, all 40 of 40 random functions of this class had a critical point.
+
+Budget: about 40 minutes of CPU here; 12 runner jobs (python: sympy and python-flint).
+Prior: FAIL-X likely; not firm.
+A Sonnet 5.5 second pass checked the method and the code; its fixes are applied.
+Not a result.

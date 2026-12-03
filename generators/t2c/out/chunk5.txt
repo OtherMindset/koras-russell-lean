@@ -1,0 +1,6 @@
+T2c chunk 5/8: lines l1 [(1, -1, 1, 0), (1, -1, 1, 1), (1, 0, -1, -1), (1, 0, -1, 0), (1, 0, -1, 1)]; 281 classes, 810 functions
+chi(S): {'(1, -1, 1, 0)': 7, '(1, -1, 1, 1)': 7, '(1, 0, -1, -1)': 2, '(1, 0, -1, 0)': 1, '(1, 0, -1, 1)': 2}
+N1: 243 classes (694 functions) have a critical point
+fibre test: 38 classes (116 functions) have some chi(F_c) != 1
+survivors: 0 classes (0 functions): 0 N2-removed, 0 passed N2
+T2c chunk 5/8 FAIL-X: no N2-removed function survives N1 and the fibre test over C
