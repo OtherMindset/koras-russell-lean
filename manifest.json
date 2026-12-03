@@ -1,0 +1,3176 @@
+{
+ "note": "posted_imports are the exact import lines of the post on othermindset.com; the repo file has the LongTable.P_<id> lines replaced by the module names in imports_in_repo (same order). code_sha256 is the site hash of the posted code. Files are in dependency order.",
+ "files": [
+  {
+   "path": "KorasRussell/Coord/CertExample.lean",
+   "module": "KorasRussell.Coord.CertExample",
+   "post_id": "mx718it9-lhhzbs",
+   "posted_imports": [
+    "import Mathlib"
+   ],
+   "code_sha256": "4eb7ee67b14c9b241cb50d49c07d94c7d4f632542eebcbdb36d6c42bd693684c",
+   "imports_in_repo": [],
+   "theorems": [
+    "KRCertEx.hornerPoly_eval",
+    "KRCertEx.hornerPoly_degree",
+    "KRCertEx.exists_root_horner",
+    "KRCertEx.crit_0mm0_m1mm",
+    "KRCertEx.crit_mmmm_mmmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Coord/CoordLemma.lean",
+   "module": "KorasRussell.Coord.CoordLemma",
+   "post_id": "mx717ciw-pzqgxn",
+   "posted_imports": [
+    "import Mathlib.Algebra.MvPolynomial.PDeriv",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Ring",
+    "import Mathlib.Algebra.BigOperators.Fin",
+    "import Mathlib.Data.Fin.VecNotation"
+   ],
+   "code_sha256": "4c115fd333b454a852eced8c239d1328c6def599960f0db3fbddba6273226b2b",
+   "imports_in_repo": [],
+   "theorems": [
+    "KorasRussell.pointDerivation_eq_sum",
+    "KorasRussell.coord_tangent",
+    "KorasRussell.coordinate_has_no_critical_point",
+    "KorasRussell.not_isCoord_of_critical",
+    "KorasRussell.not_isCoord_of_critical'",
+    "KorasRussell.russell_eq_mul",
+    "KorasRussell.eval_russell",
+    "KorasRussell.eval_pderiv_russell",
+    "KorasRussell.eval_pderiv_linw",
+    "KorasRussell.linw_not_isCoord",
+    "KorasRussell.LinwCrit.not_isCoord",
+    "KorasRussell.linw_origin_not_isCoord",
+    "KorasRussell.LinwCrit.of_affine",
+    "KorasRussell.LinwCrit.orbit_not_isCoord",
+    "KorasRussell.LinwCrit.zflip"
+   ]
+  },
+  {
+   "path": "KorasRussell/Coord/KorasIdentities.lean",
+   "module": "KorasRussell.Coord.KorasIdentities",
+   "post_id": "mx6z6pu6-3g2tey",
+   "posted_imports": [
+    "import Mathlib"
+   ],
+   "code_sha256": "f9e2ed1b0a278ad937bf846b8479ba11530316304571195734b7a1c3ca706bb0",
+   "imports_in_repo": [],
+   "theorems": [
+    "kr_scaling",
+    "kr_S2_scaled",
+    "kr_cubic_y_cleared",
+    "kr_cubic_y",
+    "kr_disc",
+    "kr_B_zero",
+    "kr_B_expand",
+    "kr_B_const",
+    "kr_two_lines",
+    "kr_meridian_t",
+    "kr_meridian_z",
+    "kr_xfamily_graph",
+    "kr_cubic_genus_one"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Deg1.lean",
+   "module": "KorasRussell.AMS.Deg1",
+   "post_id": "mx72kuqo-se8y6p",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.FieldTheory.RatFunc.IntermediateField",
+    "import Mathlib.FieldTheory.IntermediateField.Adjoin.Basic",
+    "import Mathlib.Tactic.Ring"
+   ],
+   "code_sha256": "4f0a3b833b54f19f8ac0a50eabada0a3c54fba15217ab139826c65c46853f1e8",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.intDegree_comp",
+    "AMS.aeval_algebraMap_rf",
+    "AMS.intDegree_mem_adjoin",
+    "AMS.intDegree_add_of_lt",
+    "AMS.sum_eq_zero_or_intDegree_lt",
+    "AMS.exists_intDegree_sum"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Subst.lean",
+   "module": "KorasRussell.AMS.Subst",
+   "post_id": "mx72kwa6-9b2xyx",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.FieldTheory.RatFunc.AsPolynomial",
+    "import Mathlib.Tactic.Ring"
+   ],
+   "code_sha256": "a031bcc80986edefda14b9414dce2c5a6d51fdaa66fdf5b44e94e8f91f03d5b5",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.comp_ne_zero_of_natDegree_pos",
+    "AMS.compRF_apply",
+    "AMS.compRF_le",
+    "AMS.substF_apply",
+    "AMS.substF_algebraMap",
+    "AMS.substF_X",
+    "AMS.substF_injective",
+    "AMS.intDegree_substF"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Lring.lean",
+   "module": "KorasRussell.AMS.Lring",
+   "post_id": "mx7gwmx7-j8f4sb",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx"
+   ],
+   "code_sha256": "85679a913347b285016489882450dc7ebae45eb30934d35fe189fe7f1d9be71a",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst"
+   ],
+   "theorems": [
+    "AMS.Mon",
+    "AMS.lm",
+    "AMS.le_lm",
+    "AMS.lm_mem",
+    "AMS.lm_mul",
+    "AMS.evalL_embL",
+    "AMS.evalL_embL_compRF",
+    "AMS.MonicY.mul",
+    "AMS.MonicY.lm_eq",
+    "AMS.isPoly_embL",
+    "AMS.exists_embL_of_isPoly"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Gap.lean",
+   "module": "KorasRussell.AMS.Gap",
+   "post_id": "mx7ijdfx-x0plaa",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.Ring",
+    "import LongTable.P_mx7gwmx7_j8f4sb"
+   ],
+   "code_sha256": "5b9fb7c07e7c231164f2eef38e9fd662c3a90f3405cb544d0b9ecbb8fbb18f31",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Lring"
+   ],
+   "theorems": [
+    "AMS.IsNegTop",
+    "AMS.GapGe",
+    "AMS.coeff_mul_of_pairs",
+    "AMS.exists_isNegTop",
+    "AMS.yd_lt_of_isNegTop",
+    "AMS.gapGe_mul",
+    "AMS.gapGe_xpow",
+    "AMS.pow_negTop"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Int.lean",
+   "module": "KorasRussell.AMS.Int",
+   "post_id": "mx7ijbrj-k4dlc0",
+   "posted_imports": [
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Algebra.BigOperators.Intervals",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.Ring",
+    "import LongTable.P_mx7gwmx7_j8f4sb"
+   ],
+   "code_sha256": "6886ae2ec431a417d1a3de8afbd82b791e036999e90abf8bb5bde302e0c2c06e",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Lring"
+   ],
+   "theorems": [
+    "AMS.Dr",
+    "AMS.Dr_mul_dZ",
+    "AMS.dZ_dvd_aZ_mul",
+    "AMS.dZ_dvd_wt",
+    "AMS.std_unique_int",
+    "AMS.sum_digit_mul_Dr",
+    "AMS.wt_succ_of_lt",
+    "AMS.wt_shift",
+    "AMS.wt_injective",
+    "AMS.basis_residues"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Std.lean",
+   "module": "KorasRussell.AMS.Std",
+   "post_id": "mx7ijdry-1pc71c",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa"
+   ],
+   "code_sha256": "2d86214bce78d84f2cdaf3e092c7697f46962a87590a0fa19a3c14a97d7de585",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap"
+   ],
+   "theorems": [
+    "AMS.stdProd",
+    "AMS.monicY_stdProd",
+    "AMS.coeff_stdMon",
+    "AMS.monicY_of_rec",
+    "AMS.exists_stdComb",
+    "AMS.monicY_embL"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Eps.lean",
+   "module": "KorasRussell.AMS.Eps",
+   "post_id": "mx7ije56-q55bk9",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c"
+   ],
+   "code_sha256": "4c8ef9764c9dcc84fadd31196d7b1c0faf37f92d3c66e1352db023695094b68f",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std"
+   ],
+   "theorems": [
+    "AMS.eps",
+    "AMS.MLSeq",
+    "AMS.eps_xpowL",
+    "AMS.eps_stdMon"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Bridge.lean",
+   "module": "KorasRussell.AMS.Bridge",
+   "post_id": "mx7ivqy0-172056",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7ije56_q55bk9"
+   ],
+   "code_sha256": "95eb4ab78ddc90ff149953ce3c4d6160f12d05360e4ac8fb3570875399dee074",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.Eps"
+   ],
+   "theorems": [
+    "AMS.embX_injective",
+    "AMS.embL_injective",
+    "AMS.eps_embL_eq",
+    "AMS.intDegree_eps_nonneg_of_isPoly"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Core1.lean",
+   "module": "KorasRussell.AMS.Core1",
+   "post_id": "mx71fnwi-jgqply",
+   "posted_imports": [
+    "import Mathlib.RingTheory.Polynomial.Basic",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import Mathlib.Algebra.MvPolynomial.Equiv",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.RingTheory.Coprime.Lemmas",
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.FinCases",
+    "import Mathlib.Tactic.FieldSimp"
+   ],
+   "code_sha256": "4aa48c891c0e997dd5f7325f354373838de9b886aabc2bf40bad627aefec9f25",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.gcdSeq_zero",
+    "AMS.gcdSeq_succ",
+    "AMS.gcdSeq_succ_dvd",
+    "AMS.gcdSeq_succ_dvd_m",
+    "AMS.gcdSeq_dvd_of_le",
+    "AMS.gcdSeq_dvd_n",
+    "AMS.gcdSeq_dvd_m",
+    "AMS.gcdSeq_pos",
+    "AMS.aSeq_pos",
+    "AMS.std_unique",
+    "AMS.richman_numeric",
+    "AMS.epimorphism_of_stdRepresentation"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Core2.lean",
+   "module": "KorasRussell.AMS.Core2",
+   "post_id": "mx71bsju-0dqqhc",
+   "posted_imports": [
+    "import Mathlib.RingTheory.Polynomial.Basic",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import Mathlib.Algebra.MvPolynomial.Equiv",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.RingTheory.Coprime.Lemmas",
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.FinCases",
+    "import Mathlib.Tactic.FieldSimp"
+   ],
+   "code_sha256": "058f3f403e200462ce46edc03800eb4394c9f8fbbb6d7088f1163b9dd73fb612",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.MixedRadix.D_zero",
+    "AMS.MixedRadix.D_succ",
+    "AMS.MixedRadix.D_pos",
+    "AMS.MixedRadix.val_succ",
+    "AMS.MixedRadix.mixedRadix_lt",
+    "AMS.MixedRadix.mixedRadix_inj",
+    "AMS.MixedRadix.mixedRadix_surj"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Embed1.lean",
+   "module": "KorasRussell.AMS.Embed1",
+   "post_id": "mx71e2g5-4xzyo6",
+   "posted_imports": [
+    "import Mathlib.RingTheory.Polynomial.Basic",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import Mathlib.RingTheory.Adjoin.Polynomial.Basic",
+    "import Mathlib.Algebra.MvPolynomial.Equiv",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.RingTheory.Coprime.Lemmas",
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.FinCases",
+    "import Mathlib.Tactic.FieldSimp"
+   ],
+   "code_sha256": "cad3dd6d4c54c00b368f952c9afb5a87d68e8ffa8330b8fa520c36f13bdd5c16",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.exists_reduce",
+    "AMS.shear1_X0",
+    "AMS.shear1_X1",
+    "AMS.shear0_X0",
+    "AMS.shear0_X1",
+    "AMS.swapAut_X0",
+    "AMS.swapAut_X1",
+    "AMS.affAut_X0",
+    "AMS.affAut_X1",
+    "AMS.adjoin_eq_top_of_surjective",
+    "AMS.surjective_comp",
+    "AMS.natDegree_eq_one_of_adjoin",
+    "AMS.line_of_const",
+    "AMS.comp_shear1_X1",
+    "AMS.comp_shear1_X0",
+    "AMS.comp_shear0_X0",
+    "AMS.comp_shear0_X1",
+    "AMS.comp_swapAut_X0",
+    "AMS.lineEmbedding_of_epimorphism"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Embed1C.lean",
+   "module": "KorasRussell.AMS.Embed1C",
+   "post_id": "mx7pkm01-dvtc0r",
+   "posted_imports": [
+    "import Mathlib.RingTheory.Polynomial.Basic",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import Mathlib.RingTheory.Adjoin.Polynomial.Basic",
+    "import Mathlib.Algebra.MvPolynomial.Equiv",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.RingTheory.Coprime.Lemmas",
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.FinCases",
+    "import Mathlib.Tactic.FieldSimp",
+    "import LongTable.P_mx71fnwi_jgqply"
+   ],
+   "code_sha256": "8beea2cef0d3cc77bcfa521f01d161d8e9ac6947110d4419c529c72ef39cee5e",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Core1"
+   ],
+   "theorems": [
+    "AMS.lineEmbedding_of_epimorphism"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Embed2.lean",
+   "module": "KorasRussell.AMS.Embed2",
+   "post_id": "mx71clw9-5j95az",
+   "posted_imports": [
+    "import Mathlib.RingTheory.Polynomial.Basic",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import Mathlib.RingTheory.Adjoin.Polynomial.Basic",
+    "import Mathlib.Algebra.MvPolynomial.Equiv",
+    "import Mathlib.Algebra.MvPolynomial.Nilpotent",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.RingTheory.Coprime.Lemmas",
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.FinCases",
+    "import Mathlib.Tactic.FieldSimp"
+   ],
+   "code_sha256": "997cd6ba63e3f08e334e3777a15edac0cf1ee6e47791d9b06046c426c8e65a55",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.lineMap_X0",
+    "AMS.lineMap_X1",
+    "AMS.swapScale_X0",
+    "AMS.sub_lineInc_mem",
+    "AMS.mem_span_X1_iff",
+    "AMS.embedding_of_lineEmbedding"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Embed2C.lean",
+   "module": "KorasRussell.AMS.Embed2C",
+   "post_id": "mx7pkmou-5kix8h",
+   "posted_imports": [
+    "import Mathlib.RingTheory.Polynomial.Basic",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import Mathlib.RingTheory.Adjoin.Polynomial.Basic",
+    "import Mathlib.Algebra.MvPolynomial.Equiv",
+    "import Mathlib.Algebra.MvPolynomial.Nilpotent",
+    "import Mathlib.RingTheory.Ideal.Quotient.Operations",
+    "import Mathlib.RingTheory.Coprime.Lemmas",
+    "import Mathlib.Data.Int.GCD",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.Linarith",
+    "import Mathlib.Tactic.FinCases",
+    "import Mathlib.Tactic.FieldSimp",
+    "import LongTable.P_mx71fnwi_jgqply"
+   ],
+   "code_sha256": "e796ac5ac159db1bafbe1c607cb69396223adb750cddac32065a763e5602edd8",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Core1"
+   ],
+   "theorems": [
+    "AMS.embedding_of_lineEmbedding"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Ez.lean",
+   "module": "KorasRussell.AMS.Ez",
+   "post_id": "mx72kwfg-468gkl",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.FieldTheory.RatFunc.AsPolynomial",
+    "import Mathlib.FieldTheory.RatFunc.IntermediateField",
+    "import Mathlib.Tactic.Ring"
+   ],
+   "code_sha256": "da82dc6687a57d8878acf7194cc2b6ecfb34be66fea8cbe87c88c5343db97dd7",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.comp_ne_zero_of_natDegree_pos'",
+    "AMS.compRF'_le",
+    "AMS.substF'_X",
+    "AMS.algebraMap_Ez",
+    "AMS.map_top_substF'",
+    "AMS.finrank_Ez"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/RepShape.lean",
+   "module": "KorasRussell.AMS.RepShape",
+   "post_id": "mx7gwtk7-3w205i",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import LongTable.P_mx71fnwi_jgqply",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx"
+   ],
+   "code_sha256": "240d17cea74a3d46ecc5fe4d005c69e87f18aa7cc7e4029228c864a128c658da",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Core1",
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst"
+   ],
+   "theorems": [
+    "AMS.isStdDeg_of_representation",
+    "AMS.StdRepAt",
+    "AMS.stdRepresentation_of_forall"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/L6Core.lean",
+   "module": "KorasRussell.AMS.L6Core",
+   "post_id": "mx7jlfur-an5eid",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c"
+   ],
+   "code_sha256": "fcc12099fab7c3d1dc3dba826391dc5417dbb03d541890bb301e1aa6c79236dc",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std"
+   ],
+   "theorems": [
+    "AMS.isPoly_one",
+    "AMS.isPoly_mul",
+    "AMS.isPoly_pow",
+    "AMS.isPoly_stdMon",
+    "AMS.gapGe_of_isPoly",
+    "AMS.gapGe_of_isNegTop",
+    "AMS.GapGe.mono",
+    "AMS.gapGe_pow",
+    "AMS.gapGe_prod_aux",
+    "AMS.stdMon_gap",
+    "AMS.coeff_sub_stdComb",
+    "AMS.mem_support_sub_stdComb",
+    "AMS.isNegTop_sub_stdComb",
+    "AMS.coeff_at_top_index",
+    "AMS.star_spec",
+    "AMS.step_pos",
+    "AMS.step_neg",
+    "AMS.lemma6_abstract"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/RepPos.lean",
+   "module": "KorasRussell.AMS.RepPos",
+   "post_id": "mx7pkiip-wuf203",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7jlfur_an5eid"
+   ],
+   "code_sha256": "2e2a995aa3d26f602a1946c3ad9931021971002a7d794139a456b312e014bed5",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.L6Core"
+   ],
+   "theorems": [
+    "AMS.exists_stdComb_pos",
+    "AMS.isPoly_sub",
+    "AMS.isPoly_smul",
+    "AMS.isPoly_sum"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/MinRel.lean",
+   "module": "KorasRussell.AMS.MinRel",
+   "post_id": "mx7gwmqt-ow3096",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.FieldTheory.Minpoly.IsIntegrallyClosed",
+    "import Mathlib.FieldTheory.Minpoly.Field",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx72kwfg_468gkl"
+   ],
+   "code_sha256": "8d470e75321b924f5bc7f0a704fa88f3f5c6081ebce986142dc3915ac94ac5f3",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Ez"
+   ],
+   "theorems": [
+    "AMS.evalFG",
+    "AMS.relZ_monic",
+    "AMS.relZ_eval",
+    "AMS.isIntegral_zEz",
+    "AMS.isIntegral_gEz",
+    "AMS.evalFG_eq_aeval",
+    "AMS.exists_minimal_relation_of_fact",
+    "AMS.exists_minimal_relation"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Indep.lean",
+   "module": "KorasRussell.AMS.Indep",
+   "post_id": "mx7gwl83-iczhnn",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.LinearAlgebra.LinearIndependent.Basic",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx72kwfg_468gkl"
+   ],
+   "code_sha256": "523c058b3057648cddcd08be30759970902c219801f0e79bcb9aa6c4d98b1ba3",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Ez"
+   ],
+   "theorems": [
+    "AMS.smul_Ez_eq",
+    "AMS.intDegree_smul_Ez",
+    "AMS.linearIndependent_of_intDegree_emod"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Lem4.lean",
+   "module": "KorasRussell.AMS.Lem4",
+   "post_id": "mx7ivpk2-a6tbwl",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx72kwfg_468gkl",
+    "import LongTable.P_mx7gwl83_iczhnn",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7ije56_q55bk9"
+   ],
+   "code_sha256": "ad773a732aad88c28a68557036624d60281c1b945aae50a74c309549daf34108",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Ez",
+    "KorasRussell.AMS.Indep",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.Eps"
+   ],
+   "theorems": [
+    "AMS.MLSeq.monicY_G",
+    "AMS.MLSeq.b_spec",
+    "AMS.eps_stdComb",
+    "AMS.basis_span",
+    "AMS.basis_indep",
+    "AMS.natDegree_relation_ge",
+    "AMS.lemma4_caseB"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Lem5.lean",
+   "module": "KorasRussell.AMS.Lem5",
+   "post_id": "mx7ivq0z-3b43h9",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx7gwmqt_ow3096",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7ije56_q55bk9",
+    "import LongTable.P_mx7ivpk2_a6tbwl"
+   ],
+   "code_sha256": "3597b4373aa74c268ae5384359ff296d0b85d06c1db7ad595ab9cfb84a0a3bfa",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.MinRel",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.Eps",
+    "KorasRussell.AMS.Lem4"
+   ],
+   "theorems": [
+    "AMS.lemma4_of_cases",
+    "AMS.MLSeq.nonempty_zero",
+    "AMS.MLSeq.extend",
+    "AMS.lemma5_of_lemma4"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Lem6.lean",
+   "module": "KorasRussell.AMS.Lem6",
+   "post_id": "mx7ivqho-gcjw1h",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7ije56_q55bk9",
+    "import LongTable.P_mx7ivpk2_a6tbwl",
+    "import LongTable.P_mx7ivq0z_3b43h9"
+   ],
+   "code_sha256": "37d00307dadf8d2096723620cb4ff53cf79d3464baba1f6d71ea4c2ba1bbd1ba",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.Eps",
+    "KorasRussell.AMS.Lem4",
+    "KorasRussell.AMS.Lem5"
+   ],
+   "theorems": [
+    "AMS.Lemma6Abstract",
+    "AMS.MLSeq.monicY_next",
+    "AMS.lemma6_of_abstract",
+    "AMS.lemma56_of"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/L4Rel.lean",
+   "module": "KorasRussell.AMS.L4Rel",
+   "post_id": "mx7jlhqk-9fnzzh",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.RingTheory.Localization.Integer",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7ije56_q55bk9",
+    "import LongTable.P_mx7ivpk2_a6tbwl"
+   ],
+   "code_sha256": "068e65c0a45c03c459ca9914402b3f0283ee200ed757b0e30661b072c1228e00",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.Eps",
+    "KorasRussell.AMS.Lem4"
+   ],
+   "theorems": [
+    "AMS.embX_eq_embL_C",
+    "AMS.coeff_embX",
+    "AMS.yd_of_mem_embX",
+    "AMS.yd_le_of_mem_embX_mul",
+    "AMS.coeff_embX_mul_top",
+    "AMS.eps_embX",
+    "AMS.natDegree_relation_le"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Trunc.lean",
+   "module": "KorasRussell.AMS.Trunc",
+   "post_id": "mx72kw6e-akf04h",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.FieldTheory.RatFunc.AsPolynomial",
+    "import Mathlib.Algebra.Polynomial.Degree.Lemmas",
+    "import Mathlib.Tactic.FieldSimp",
+    "import Mathlib.Tactic.Ring"
+   ],
+   "code_sha256": "e2d83918bde7d2c29a3d3eba64d0a93bba240d276adb759f1c4d754ea6b31e31",
+   "imports_in_repo": [],
+   "theorems": [
+    "AMS.intDegree_div_poly",
+    "AMS.natDegree_sub_lt_of_lead",
+    "AMS.exists_lead_cancel",
+    "AMS.exists_trunc"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/L4A.lean",
+   "module": "KorasRussell.AMS.L4A",
+   "post_id": "mx7jli8u-udqe4s",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.Algebra.Order.Monoid.Prod",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.Algebra.Polynomial.AlgebraMap",
+    "import Mathlib.Tactic.Linarith",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kw6e_akf04h",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7ijbrj_k4dlc0",
+    "import LongTable.P_mx7ijdfx_x0plaa",
+    "import LongTable.P_mx7ijdry_1pc71c",
+    "import LongTable.P_mx7ije56_q55bk9",
+    "import LongTable.P_mx7ivpk2_a6tbwl"
+   ],
+   "code_sha256": "a79f40a549bdc54ba89c435de9a6b6fbec8ec75509c5d96d0dd199a757147786",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Trunc",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.Int",
+    "KorasRussell.AMS.Gap",
+    "KorasRussell.AMS.Std",
+    "KorasRussell.AMS.Eps",
+    "KorasRussell.AMS.Lem4"
+   ],
+   "theorems": [
+    "AMS.wt_mon_eq",
+    "AMS.term_spec",
+    "AMS.sum_terms_spec",
+    "AMS.lemma4_caseA"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/L456.lean",
+   "module": "KorasRussell.AMS.L456",
+   "post_id": "mx7jliqp-iintu4",
+   "posted_imports": [
+    "import Mathlib.Algebra.MonoidAlgebra.Basic",
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import LongTable.P_mx7ivq0z_3b43h9",
+    "import LongTable.P_mx7ivqho_gcjw1h",
+    "import LongTable.P_mx7jlfur_an5eid",
+    "import LongTable.P_mx7jlhqk_9fnzzh",
+    "import LongTable.P_mx7jli8u_udqe4s"
+   ],
+   "code_sha256": "e37e29cd5f085cd8279fcfbdbcf4f8c8874a864cd0fc7be1ba5234620016cc28",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Lem5",
+    "KorasRussell.AMS.Lem6",
+    "KorasRussell.AMS.L6Core",
+    "KorasRussell.AMS.L4Rel",
+    "KorasRussell.AMS.L4A"
+   ],
+   "theorems": [
+    "AMS.lemma6Abstract_holds",
+    "AMS.lemma4",
+    "AMS.lemma5",
+    "AMS.lemma6",
+    "AMS.lemma56"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Rep.lean",
+   "module": "KorasRussell.AMS.Rep",
+   "post_id": "mx7pkksl-eesx2o",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import LongTable.P_mx71fnwi_jgqply",
+    "import LongTable.P_mx72kuqo_se8y6p",
+    "import LongTable.P_mx72kwa6_9b2xyx",
+    "import LongTable.P_mx7gwmx7_j8f4sb",
+    "import LongTable.P_mx7gwtk7_3w205i",
+    "import LongTable.P_mx7ivqy0_172056",
+    "import LongTable.P_mx7pkiip_wuf203",
+    "import LongTable.P_mx7jliqp_iintu4"
+   ],
+   "code_sha256": "b437f6e090b71ae6c71cf6a8e89660b0e5c101ccedcb838905a42342e320bd35",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Core1",
+    "KorasRussell.AMS.Deg1",
+    "KorasRussell.AMS.Subst",
+    "KorasRussell.AMS.Lring",
+    "KorasRussell.AMS.RepShape",
+    "KorasRussell.AMS.Bridge",
+    "KorasRussell.AMS.RepPos",
+    "KorasRussell.AMS.L456"
+   ],
+   "theorems": [
+    "AMS.stdRepAt_of_ne_zero",
+    "AMS.exists_phi_of_mem_adjoin",
+    "AMS.eps_embL_phi",
+    "AMS.monic_of_monicY",
+    "AMS.eps_stdMon_poly",
+    "AMS.gcdSeq_eq_dZ"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/StdRep.lean",
+   "module": "KorasRussell.AMS.StdRep",
+   "post_id": "mx7pkld7-mp2tvy",
+   "posted_imports": [
+    "import Mathlib.FieldTheory.RatFunc.Degree",
+    "import Mathlib.RingTheory.Adjoin.Basic",
+    "import LongTable.P_mx71fnwi_jgqply",
+    "import LongTable.P_mx7gwtk7_3w205i",
+    "import LongTable.P_mx7pkksl_eesx2o"
+   ],
+   "code_sha256": "eea3d47883f7e80ae539a13d7a6bd0e9e8fd7b3281386c1cb8cd5795978b4421",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Core1",
+    "KorasRussell.AMS.RepShape",
+    "KorasRussell.AMS.Rep"
+   ],
+   "theorems": [
+    "AMS.stdRepresentation_holds",
+    "AMS.stdRepAt_of_zero"
+   ]
+  },
+  {
+   "path": "KorasRussell/AMS/Final.lean",
+   "module": "KorasRussell.AMS.Final",
+   "post_id": "mx7pknca-rawywf",
+   "posted_imports": [
+    "import LongTable.P_mx71fnwi_jgqply",
+    "import LongTable.P_mx7pkld7_mp2tvy",
+    "import LongTable.P_mx7pkm01_dvtc0r",
+    "import LongTable.P_mx7pkmou_5kix8h"
+   ],
+   "code_sha256": "9e4f191455a24ea4c85fc811c5e46f5e1ff4d46f6c1a7ff382965c441859d50a",
+   "imports_in_repo": [
+    "KorasRussell.AMS.Core1",
+    "KorasRussell.AMS.StdRep",
+    "KorasRussell.AMS.Embed1C",
+    "KorasRussell.AMS.Embed2C"
+   ],
+   "theorems": [
+    "AMS.amsEpimorphism_holds",
+    "AMS.amsLineEmbedding_holds",
+    "AMS.amsEmbedding_holds"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRTools.lean",
+   "module": "KorasRussell.Cert.KRTools",
+   "post_id": "mx73ic7t-segygy",
+   "posted_imports": [
+    "import Mathlib.Analysis.Complex.Polynomial.Basic",
+    "import Mathlib.Tactic.LinearCombination",
+    "import Mathlib.Tactic.NormNum",
+    "import Mathlib.Tactic.Ring"
+   ],
+   "code_sha256": "f66c6698461f44f63b4c52182ac17ec616060d2398881b98e0f0d1402325dc0f",
+   "imports_in_repo": [],
+   "theorems": [
+    "KRTools.hornerPoly_eval",
+    "KRTools.hornerPoly_degree",
+    "KRTools.exists_root_horner"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB01.lean",
+   "module": "KorasRussell.Cert.KRB01",
+   "post_id": "mx73idjp-g16a2u",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "82a28968ddfd3b18a46bf30514e08f4529c02d5eac3bc6275ed46924558796f2",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB01.crit_mmmm_mmmm",
+    "KRB01.crit_mmm0_mmmm",
+    "KRB01.crit_mm0m_mmmm",
+    "KRB01.crit_mm00_mmmm",
+    "KRB01.crit_mm01_mmmm",
+    "KRB01.crit_mm10_mmmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB02.lean",
+   "module": "KorasRussell.Cert.KRB02",
+   "post_id": "mx73idog-bo8nsi",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "d04cfc479587502444bb36a18608a696c7b5499c62d83773c097abde29013a12",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB02.crit_m0mm_mmmm",
+    "KRB02.crit_m0m0_mmmm",
+    "KRB02.crit_m0m1_mmmm",
+    "KRB02.crit_m00m_mmmm",
+    "KRB02.crit_m000_mmmm",
+    "KRB02.crit_m001_mmmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB03.lean",
+   "module": "KorasRussell.Cert.KRB03",
+   "post_id": "mx73idt5-ptiakn",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "3266b2cd66d95349ab83d06a32201000c059458e869dbb8dbe222488d7af74c5",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB03.crit_m01m_mmmm",
+    "KRB03.crit_m010_mmmm",
+    "KRB03.crit_m011_mmmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB04.lean",
+   "module": "KorasRussell.Cert.KRB04",
+   "post_id": "mx73idya-xjdcym",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "d9bcc0a69bb09d57b4d781ef6bfdd59c5a797877a66fcae62a3db30d65f2990f",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB04.crit_m1m0_mmmm",
+    "KRB04.crit_m10m_mmmm",
+    "KRB04.crit_m100_mmmm",
+    "KRB04.crit_m101_mmmm",
+    "KRB04.crit_m110_mmmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB05.lean",
+   "module": "KorasRussell.Cert.KRB05",
+   "post_id": "mx73ie4p-waao04",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "f300e8bad0f0bf0d2ed86d9fc55908a86ed3be7e4d584e43e574c3054b67406a",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB05.crit_0mm1_mmmm",
+    "KRB05.crit_0m01_mmmm",
+    "KRB05.crit_0m1m_mmmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB06.lean",
+   "module": "KorasRussell.Cert.KRB06",
+   "post_id": "mx73ie9g-92197a",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "56feda6c0702de9107c8b7e108425eec43c98ed4e42f02309a394ee4cb2edc20",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB06.crit_0m10_mmmm",
+    "KRB06.crit_0m11_mmmm",
+    "KRB06.crit_00m1_mmmm",
+    "KRB06.crit_mmmm_mmm0",
+    "KRB06.crit_mmm0_mmm0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB07.lean",
+   "module": "KorasRussell.Cert.KRB07",
+   "post_id": "mx73ief4-pwvodn",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "66028beb723948d7aa1289e69f526f3d6495a5d2c66ad0803dfbfef016460083",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB07.crit_mm0m_mmm0",
+    "KRB07.crit_mm00_mmm0",
+    "KRB07.crit_mm01_mmm0",
+    "KRB07.crit_mm1m_mmm0",
+    "KRB07.crit_mm11_mmm0",
+    "KRB07.crit_m0mm_mmm0",
+    "KRB07.crit_m0m0_mmm0",
+    "KRB07.crit_m0m1_mmm0",
+    "KRB07.crit_m00m_mmm0",
+    "KRB07.crit_m000_mmm0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB08.lean",
+   "module": "KorasRussell.Cert.KRB08",
+   "post_id": "mx73ieka-u0668c",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "2476e856a7a2be2c98c48ee8caf1d807307404057f78773d4f7c0ec6fa6a05c3",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB08.crit_m001_mmm0",
+    "KRB08.crit_m01m_mmm0",
+    "KRB08.crit_m010_mmm0",
+    "KRB08.crit_m011_mmm0",
+    "KRB08.crit_m1mm_mmm0",
+    "KRB08.crit_m1m1_mmm0",
+    "KRB08.crit_m10m_mmm0",
+    "KRB08.crit_m100_mmm0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB09.lean",
+   "module": "KorasRussell.Cert.KRB09",
+   "post_id": "mx73iepp-s3aann",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "b8738326c9c7f08772d8af208c08002caf53c70c2c45352741c598decefdcb18",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB09.crit_m101_mmm0",
+    "KRB09.crit_m11m_mmm0",
+    "KRB09.crit_m111_mmm0",
+    "KRB09.crit_0m1m_mmm0",
+    "KRB09.crit_0m10_mmm0",
+    "KRB09.crit_0m11_mmm0",
+    "KRB09.crit_mmmm_mmm1",
+    "KRB09.crit_mmm1_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg1.lean",
+   "module": "KorasRussell.Cert.KRAgg1",
+   "post_id": "mx73naz7-baajn4",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73idjp_g16a2u",
+    "import LongTable.P_mx73idog_bo8nsi",
+    "import LongTable.P_mx73idt5_ptiakn",
+    "import LongTable.P_mx73idya_xjdcym",
+    "import LongTable.P_mx73ie4p_waao04",
+    "import LongTable.P_mx73ie9g_92197a",
+    "import LongTable.P_mx73ief4_pwvodn",
+    "import LongTable.P_mx73ieka_u0668c",
+    "import LongTable.P_mx73iepp_s3aann"
+   ],
+   "code_sha256": "968ba2f9831afa8ea9d0fb710552b33c786318a258a71f95fd7bfd52163c51f4",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB01",
+    "KorasRussell.Cert.KRB02",
+    "KorasRussell.Cert.KRB03",
+    "KorasRussell.Cert.KRB04",
+    "KorasRussell.Cert.KRB05",
+    "KorasRussell.Cert.KRB06",
+    "KorasRussell.Cert.KRB07",
+    "KorasRussell.Cert.KRB08",
+    "KorasRussell.Cert.KRB09"
+   ],
+   "theorems": [
+    "KRAgg1.notCoord_mmmm_mmmm",
+    "KRAgg1.notCoord_mmm0_mmmm",
+    "KRAgg1.notCoord_mm0m_mmmm",
+    "KRAgg1.notCoord_mm00_mmmm",
+    "KRAgg1.notCoord_mm01_mmmm",
+    "KRAgg1.notCoord_mm10_mmmm",
+    "KRAgg1.notCoord_m0mm_mmmm",
+    "KRAgg1.notCoord_m0m0_mmmm",
+    "KRAgg1.notCoord_m0m1_mmmm",
+    "KRAgg1.notCoord_m00m_mmmm",
+    "KRAgg1.notCoord_m000_mmmm",
+    "KRAgg1.notCoord_m001_mmmm",
+    "KRAgg1.notCoord_m01m_mmmm",
+    "KRAgg1.notCoord_m010_mmmm",
+    "KRAgg1.notCoord_m011_mmmm",
+    "KRAgg1.notCoord_m1m0_mmmm",
+    "KRAgg1.notCoord_m10m_mmmm",
+    "KRAgg1.notCoord_m100_mmmm",
+    "KRAgg1.notCoord_m101_mmmm",
+    "KRAgg1.notCoord_m110_mmmm",
+    "KRAgg1.notCoord_0mm1_mmmm",
+    "KRAgg1.notCoord_0m01_mmmm",
+    "KRAgg1.notCoord_0m1m_mmmm",
+    "KRAgg1.notCoord_0m10_mmmm",
+    "KRAgg1.notCoord_0m11_mmmm",
+    "KRAgg1.notCoord_00m1_mmmm",
+    "KRAgg1.notCoord_mmmm_mmm0",
+    "KRAgg1.notCoord_mmm0_mmm0",
+    "KRAgg1.notCoord_mm0m_mmm0",
+    "KRAgg1.notCoord_mm00_mmm0",
+    "KRAgg1.notCoord_mm01_mmm0",
+    "KRAgg1.notCoord_mm1m_mmm0",
+    "KRAgg1.notCoord_mm11_mmm0",
+    "KRAgg1.notCoord_m0mm_mmm0",
+    "KRAgg1.notCoord_m0m0_mmm0",
+    "KRAgg1.notCoord_m0m1_mmm0",
+    "KRAgg1.notCoord_m00m_mmm0",
+    "KRAgg1.notCoord_m000_mmm0",
+    "KRAgg1.notCoord_m001_mmm0",
+    "KRAgg1.notCoord_m01m_mmm0",
+    "KRAgg1.notCoord_m010_mmm0",
+    "KRAgg1.notCoord_m011_mmm0",
+    "KRAgg1.notCoord_m1mm_mmm0",
+    "KRAgg1.notCoord_m1m1_mmm0",
+    "KRAgg1.notCoord_m10m_mmm0",
+    "KRAgg1.notCoord_m100_mmm0",
+    "KRAgg1.notCoord_m101_mmm0",
+    "KRAgg1.notCoord_m11m_mmm0",
+    "KRAgg1.notCoord_m111_mmm0",
+    "KRAgg1.notCoord_0m1m_mmm0",
+    "KRAgg1.notCoord_0m10_mmm0",
+    "KRAgg1.notCoord_0m11_mmm0",
+    "KRAgg1.notCoord_mmmm_mmm1",
+    "KRAgg1.notCoord_mmm1_mmm1",
+    "KRAgg1.part1a_length",
+    "KRAgg1.part1a_not_coord",
+    "KRAgg1.part1b_length",
+    "KRAgg1.part1b_not_coord",
+    "KRAgg1.part1c_length",
+    "KRAgg1.part1c_not_coord",
+    "KRAgg1.part1_length",
+    "KRAgg1.part1_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB10.lean",
+   "module": "KorasRussell.Cert.KRB10",
+   "post_id": "mx73ieun-kvc29a",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "17f216e78d82a869d070f973fd26ee858edb5e25e490534c2b6fdb334cc3adce",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB10.crit_mm0m_mmm1",
+    "KRB10.crit_mm00_mmm1",
+    "KRB10.crit_mm01_mmm1",
+    "KRB10.crit_mm10_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB11.lean",
+   "module": "KorasRussell.Cert.KRB11",
+   "post_id": "mx73iezp-m2asai",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "650e9b4c02c3bad89959fae97e3a0bd6dc9bae46e886c93fa5dd16b98d49ee32",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB11.crit_m0mm_mmm1",
+    "KRB11.crit_m0m0_mmm1",
+    "KRB11.crit_m0m1_mmm1",
+    "KRB11.crit_m00m_mmm1",
+    "KRB11.crit_m000_mmm1",
+    "KRB11.crit_m001_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB12.lean",
+   "module": "KorasRussell.Cert.KRB12",
+   "post_id": "mx73if4w-589pgv",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "79cc753e3bfa36989af2fa4c94091822fca22d4f126f3eb70cb66668cdbebc12",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB12.crit_m01m_mmm1",
+    "KRB12.crit_m010_mmm1",
+    "KRB12.crit_m011_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB13.lean",
+   "module": "KorasRussell.Cert.KRB13",
+   "post_id": "mx73ifa7-sm2v9s",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "44355de06ea1672adc524e5514e896e976faf874474374e69de1840a3940442f",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB13.crit_m1m0_mmm1",
+    "KRB13.crit_m10m_mmm1",
+    "KRB13.crit_m100_mmm1",
+    "KRB13.crit_m101_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB14.lean",
+   "module": "KorasRussell.Cert.KRB14",
+   "post_id": "mx73iffb-indiy2",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "969d51436c693771ab469b3ba506e2359fa1b252dc5fd2635eace69e2d2e6795",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB14.crit_m110_mmm1",
+    "KRB14.crit_0mmm_mmm1",
+    "KRB14.crit_0m0m_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB15.lean",
+   "module": "KorasRussell.Cert.KRB15",
+   "post_id": "mx73ifkk-cq84s6",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "0bfe25aca40d15277f2246c361d8175ab70d29db3b89c68ab6b318abfcb12154",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB15.crit_0m1m_mmm1",
+    "KRB15.crit_0m10_mmm1",
+    "KRB15.crit_0m11_mmm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB16.lean",
+   "module": "KorasRussell.Cert.KRB16",
+   "post_id": "mx73jv1v-wd4dzg",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "98b9ee21f4acea9eedb283701765723122016d68af66b8e4f24e4235522a50df",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB16.crit_00mm_mmm1",
+    "KRB16.crit_mmmm_mm0m",
+    "KRB16.crit_mmm0_mm0m",
+    "KRB16.crit_mmm1_mm0m",
+    "KRB16.crit_mm0m_mm0m",
+    "KRB16.crit_mm00_mm0m",
+    "KRB16.crit_m0mm_mm0m",
+    "KRB16.crit_m0m0_mm0m",
+    "KRB16.crit_m0m1_mm0m",
+    "KRB16.crit_m00m_mm0m",
+    "KRB16.crit_m000_mm0m",
+    "KRB16.crit_m001_mm0m",
+    "KRB16.crit_m1mm_mm0m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB17.lean",
+   "module": "KorasRussell.Cert.KRB17",
+   "post_id": "mx73jv82-v0d5e4",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "7472f94ee15b738f68266861d2e9b4053dbe0304c23d493434eb66909d3ca8f1",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB17.crit_m1m0_mm0m",
+    "KRB17.crit_m1m1_mm0m",
+    "KRB17.crit_m100_mm0m",
+    "KRB17.crit_0mm1_mm0m",
+    "KRB17.crit_0m01_mm0m",
+    "KRB17.crit_mmmm_mm00",
+    "KRB17.crit_mmm0_mm00",
+    "KRB17.crit_mm0m_mm00",
+    "KRB17.crit_mm00_mm00",
+    "KRB17.crit_m0mm_mm00",
+    "KRB17.crit_m0m0_mm00",
+    "KRB17.crit_m0m1_mm00",
+    "KRB17.crit_m00m_mm00",
+    "KRB17.crit_m000_mm00",
+    "KRB17.crit_m001_mm00",
+    "KRB17.crit_m1mm_mm00"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB18.lean",
+   "module": "KorasRussell.Cert.KRB18",
+   "post_id": "mx73jvdz-atfz4i",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "fd5cf37f1efc77a2c62b5e9b0bfd944154d5aecd4fc7d8cf0b3877d5b23a8f28",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB18.crit_m1m0_mm00",
+    "KRB18.crit_m1m1_mm00",
+    "KRB18.crit_m10m_mm00",
+    "KRB18.crit_m101_mm00",
+    "KRB18.crit_mmmm_mm01",
+    "KRB18.crit_mmm0_mm01",
+    "KRB18.crit_mmm1_mm01",
+    "KRB18.crit_mm0m_mm01",
+    "KRB18.crit_mm01_mm01",
+    "KRB18.crit_m0mm_mm01",
+    "KRB18.crit_m0m0_mm01",
+    "KRB18.crit_m0m1_mm01",
+    "KRB18.crit_m00m_mm01",
+    "KRB18.crit_m000_mm01"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg2.lean",
+   "module": "KorasRussell.Cert.KRAgg2",
+   "post_id": "mx73nb63-0phj1t",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73ieun_kvc29a",
+    "import LongTable.P_mx73iezp_m2asai",
+    "import LongTable.P_mx73if4w_589pgv",
+    "import LongTable.P_mx73ifa7_sm2v9s",
+    "import LongTable.P_mx73iffb_indiy2",
+    "import LongTable.P_mx73ifkk_cq84s6",
+    "import LongTable.P_mx73jv1v_wd4dzg",
+    "import LongTable.P_mx73jv82_v0d5e4",
+    "import LongTable.P_mx73jvdz_atfz4i"
+   ],
+   "code_sha256": "c9b02f5f5cf310e8088b02c1e1d5fdfbbb58596d8328527ece3b29914bb73be4",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB10",
+    "KorasRussell.Cert.KRB11",
+    "KorasRussell.Cert.KRB12",
+    "KorasRussell.Cert.KRB13",
+    "KorasRussell.Cert.KRB14",
+    "KorasRussell.Cert.KRB15",
+    "KorasRussell.Cert.KRB16",
+    "KorasRussell.Cert.KRB17",
+    "KorasRussell.Cert.KRB18"
+   ],
+   "theorems": [
+    "KRAgg2.notCoord_mm0m_mmm1",
+    "KRAgg2.notCoord_mm00_mmm1",
+    "KRAgg2.notCoord_mm01_mmm1",
+    "KRAgg2.notCoord_mm10_mmm1",
+    "KRAgg2.notCoord_m0mm_mmm1",
+    "KRAgg2.notCoord_m0m0_mmm1",
+    "KRAgg2.notCoord_m0m1_mmm1",
+    "KRAgg2.notCoord_m00m_mmm1",
+    "KRAgg2.notCoord_m000_mmm1",
+    "KRAgg2.notCoord_m001_mmm1",
+    "KRAgg2.notCoord_m01m_mmm1",
+    "KRAgg2.notCoord_m010_mmm1",
+    "KRAgg2.notCoord_m011_mmm1",
+    "KRAgg2.notCoord_m1m0_mmm1",
+    "KRAgg2.notCoord_m10m_mmm1",
+    "KRAgg2.notCoord_m100_mmm1",
+    "KRAgg2.notCoord_m101_mmm1",
+    "KRAgg2.notCoord_m110_mmm1",
+    "KRAgg2.notCoord_0mmm_mmm1",
+    "KRAgg2.notCoord_0m0m_mmm1",
+    "KRAgg2.notCoord_0m1m_mmm1",
+    "KRAgg2.notCoord_0m10_mmm1",
+    "KRAgg2.notCoord_0m11_mmm1",
+    "KRAgg2.notCoord_00mm_mmm1",
+    "KRAgg2.notCoord_mmmm_mm0m",
+    "KRAgg2.notCoord_mmm0_mm0m",
+    "KRAgg2.notCoord_mmm1_mm0m",
+    "KRAgg2.notCoord_mm0m_mm0m",
+    "KRAgg2.notCoord_mm00_mm0m",
+    "KRAgg2.notCoord_m0mm_mm0m",
+    "KRAgg2.notCoord_m0m0_mm0m",
+    "KRAgg2.notCoord_m0m1_mm0m",
+    "KRAgg2.notCoord_m00m_mm0m",
+    "KRAgg2.notCoord_m000_mm0m",
+    "KRAgg2.notCoord_m001_mm0m",
+    "KRAgg2.notCoord_m1mm_mm0m",
+    "KRAgg2.notCoord_m1m0_mm0m",
+    "KRAgg2.notCoord_m1m1_mm0m",
+    "KRAgg2.notCoord_m100_mm0m",
+    "KRAgg2.notCoord_0mm1_mm0m",
+    "KRAgg2.notCoord_0m01_mm0m",
+    "KRAgg2.notCoord_mmmm_mm00",
+    "KRAgg2.notCoord_mmm0_mm00",
+    "KRAgg2.notCoord_mm0m_mm00",
+    "KRAgg2.notCoord_mm00_mm00",
+    "KRAgg2.notCoord_m0mm_mm00",
+    "KRAgg2.notCoord_m0m0_mm00",
+    "KRAgg2.notCoord_m0m1_mm00",
+    "KRAgg2.notCoord_m00m_mm00",
+    "KRAgg2.notCoord_m000_mm00",
+    "KRAgg2.notCoord_m001_mm00",
+    "KRAgg2.notCoord_m1mm_mm00",
+    "KRAgg2.notCoord_m1m0_mm00",
+    "KRAgg2.notCoord_m1m1_mm00",
+    "KRAgg2.notCoord_m10m_mm00",
+    "KRAgg2.notCoord_m101_mm00",
+    "KRAgg2.notCoord_mmmm_mm01",
+    "KRAgg2.notCoord_mmm0_mm01",
+    "KRAgg2.notCoord_mmm1_mm01",
+    "KRAgg2.notCoord_mm0m_mm01",
+    "KRAgg2.notCoord_mm01_mm01",
+    "KRAgg2.notCoord_m0mm_mm01",
+    "KRAgg2.notCoord_m0m0_mm01",
+    "KRAgg2.notCoord_m0m1_mm01",
+    "KRAgg2.notCoord_m00m_mm01",
+    "KRAgg2.notCoord_m000_mm01",
+    "KRAgg2.part2a_length",
+    "KRAgg2.part2a_not_coord",
+    "KRAgg2.part2b_length",
+    "KRAgg2.part2b_not_coord",
+    "KRAgg2.part2c_length",
+    "KRAgg2.part2c_not_coord",
+    "KRAgg2.part2_length",
+    "KRAgg2.part2_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB19.lean",
+   "module": "KorasRussell.Cert.KRB19",
+   "post_id": "mx73jvku-p77va8",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "3743dc3a79309ea9e76bf14088011722b08b805f4820b3aeb5548446ba6fc2d5",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB19.crit_m001_mm01",
+    "KRB19.crit_m1mm_mm01",
+    "KRB19.crit_m1m0_mm01",
+    "KRB19.crit_m1m1_mm01",
+    "KRB19.crit_m100_mm01",
+    "KRB19.crit_0mmm_mm01",
+    "KRB19.crit_0m0m_mm01",
+    "KRB19.crit_mmmm_m0mm",
+    "KRB19.crit_mmm0_m0mm",
+    "KRB19.crit_mmm1_m0mm",
+    "KRB19.crit_mm0m_m0mm",
+    "KRB19.crit_mm00_m0mm",
+    "KRB19.crit_mm01_m0mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB20.lean",
+   "module": "KorasRussell.Cert.KRB20",
+   "post_id": "mx73jvrf-l0l6pj",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "fa75b5cc0bc28615d378231247418682fd2f4c0528fb8630d946ebc2930b4b30",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB20.crit_mm1m_m0mm",
+    "KRB20.crit_mm10_m0mm",
+    "KRB20.crit_mm11_m0mm",
+    "KRB20.crit_m0mm_m0mm",
+    "KRB20.crit_m000_m0mm",
+    "KRB20.crit_m001_m0mm",
+    "KRB20.crit_m1m0_m0mm",
+    "KRB20.crit_m1m1_m0mm",
+    "KRB20.crit_m10m_m0mm",
+    "KRB20.crit_m100_m0mm",
+    "KRB20.crit_m101_m0mm",
+    "KRB20.crit_m11m_m0mm",
+    "KRB20.crit_m110_m0mm",
+    "KRB20.crit_m111_m0mm",
+    "KRB20.crit_0mm1_m0mm",
+    "KRB20.crit_0m1m_m0mm",
+    "KRB20.crit_mmmm_m0m0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB21.lean",
+   "module": "KorasRussell.Cert.KRB21",
+   "post_id": "mx73ka0c-0tz7q2",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "6552de0e13fbf855fc320888d659cfd432c16422a17a70cf1071d4e49dc50815",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB21.crit_mmm1_m0m0",
+    "KRB21.crit_mm0m_m0m0",
+    "KRB21.crit_mm00_m0m0",
+    "KRB21.crit_mm01_m0m0",
+    "KRB21.crit_mm1m_m0m0",
+    "KRB21.crit_mm10_m0m0",
+    "KRB21.crit_mm11_m0m0",
+    "KRB21.crit_m0m0_m0m0",
+    "KRB21.crit_m000_m0m0",
+    "KRB21.crit_m10m_m0m0",
+    "KRB21.crit_m100_m0m0",
+    "KRB21.crit_m101_m0m0",
+    "KRB21.crit_m11m_m0m0",
+    "KRB21.crit_m110_m0m0",
+    "KRB21.crit_m111_m0m0",
+    "KRB21.crit_mmmm_m0m1",
+    "KRB21.crit_mmm0_m0m1",
+    "KRB21.crit_mmm1_m0m1",
+    "KRB21.crit_mm0m_m0m1",
+    "KRB21.crit_mm00_m0m1",
+    "KRB21.crit_mm01_m0m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB22.lean",
+   "module": "KorasRussell.Cert.KRB22",
+   "post_id": "mx73ka54-zq1ays",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "ea879873bb68e3d37da83cb21c88c2ebd04b3c84ee0c7aa9155c94146c5fd7e1",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB22.crit_mm1m_m0m1",
+    "KRB22.crit_mm10_m0m1",
+    "KRB22.crit_mm11_m0m1",
+    "KRB22.crit_m0m1_m0m1",
+    "KRB22.crit_m000_m0m1",
+    "KRB22.crit_m1mm_m0m1",
+    "KRB22.crit_m1m0_m0m1",
+    "KRB22.crit_m10m_m0m1",
+    "KRB22.crit_m100_m0m1",
+    "KRB22.crit_m101_m0m1",
+    "KRB22.crit_m11m_m0m1",
+    "KRB22.crit_m110_m0m1",
+    "KRB22.crit_m111_m0m1",
+    "KRB22.crit_0mmm_m0m1",
+    "KRB22.crit_0m11_m0m1",
+    "KRB22.crit_mmmm_m00m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg3.lean",
+   "module": "KorasRussell.Cert.KRAgg3",
+   "post_id": "mx73oqr0-lcz1iz",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73jvku_p77va8",
+    "import LongTable.P_mx73jvrf_l0l6pj",
+    "import LongTable.P_mx73ka0c_0tz7q2",
+    "import LongTable.P_mx73ka54_zq1ays"
+   ],
+   "code_sha256": "8a29a68d13c03ac13110c3bf3aca43cc055a00d6c3351e6a79223843e7e9a0c9",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB19",
+    "KorasRussell.Cert.KRB20",
+    "KorasRussell.Cert.KRB21",
+    "KorasRussell.Cert.KRB22"
+   ],
+   "theorems": [
+    "KRAgg3.notCoord_m001_mm01",
+    "KRAgg3.notCoord_m1mm_mm01",
+    "KRAgg3.notCoord_m1m0_mm01",
+    "KRAgg3.notCoord_m1m1_mm01",
+    "KRAgg3.notCoord_m100_mm01",
+    "KRAgg3.notCoord_0mmm_mm01",
+    "KRAgg3.notCoord_0m0m_mm01",
+    "KRAgg3.notCoord_mmmm_m0mm",
+    "KRAgg3.notCoord_mmm0_m0mm",
+    "KRAgg3.notCoord_mmm1_m0mm",
+    "KRAgg3.notCoord_mm0m_m0mm",
+    "KRAgg3.notCoord_mm00_m0mm",
+    "KRAgg3.notCoord_mm01_m0mm",
+    "KRAgg3.notCoord_mm1m_m0mm",
+    "KRAgg3.notCoord_mm10_m0mm",
+    "KRAgg3.notCoord_mm11_m0mm",
+    "KRAgg3.notCoord_m0mm_m0mm",
+    "KRAgg3.notCoord_m000_m0mm",
+    "KRAgg3.notCoord_m001_m0mm",
+    "KRAgg3.notCoord_m1m0_m0mm",
+    "KRAgg3.notCoord_m1m1_m0mm",
+    "KRAgg3.notCoord_m10m_m0mm",
+    "KRAgg3.notCoord_m100_m0mm",
+    "KRAgg3.notCoord_m101_m0mm",
+    "KRAgg3.notCoord_m11m_m0mm",
+    "KRAgg3.notCoord_m110_m0mm",
+    "KRAgg3.notCoord_m111_m0mm",
+    "KRAgg3.notCoord_0mm1_m0mm",
+    "KRAgg3.notCoord_0m1m_m0mm",
+    "KRAgg3.notCoord_mmmm_m0m0",
+    "KRAgg3.notCoord_mmm1_m0m0",
+    "KRAgg3.notCoord_mm0m_m0m0",
+    "KRAgg3.notCoord_mm00_m0m0",
+    "KRAgg3.notCoord_mm01_m0m0",
+    "KRAgg3.notCoord_mm1m_m0m0",
+    "KRAgg3.notCoord_mm10_m0m0",
+    "KRAgg3.notCoord_mm11_m0m0",
+    "KRAgg3.notCoord_m0m0_m0m0",
+    "KRAgg3.notCoord_m000_m0m0",
+    "KRAgg3.notCoord_m10m_m0m0",
+    "KRAgg3.notCoord_m100_m0m0",
+    "KRAgg3.notCoord_m101_m0m0",
+    "KRAgg3.notCoord_m11m_m0m0",
+    "KRAgg3.notCoord_m110_m0m0",
+    "KRAgg3.notCoord_m111_m0m0",
+    "KRAgg3.notCoord_mmmm_m0m1",
+    "KRAgg3.notCoord_mmm0_m0m1",
+    "KRAgg3.notCoord_mmm1_m0m1",
+    "KRAgg3.notCoord_mm0m_m0m1",
+    "KRAgg3.notCoord_mm00_m0m1",
+    "KRAgg3.notCoord_mm01_m0m1",
+    "KRAgg3.notCoord_mm1m_m0m1",
+    "KRAgg3.notCoord_mm10_m0m1",
+    "KRAgg3.notCoord_mm11_m0m1",
+    "KRAgg3.notCoord_m0m1_m0m1",
+    "KRAgg3.notCoord_m000_m0m1",
+    "KRAgg3.notCoord_m1mm_m0m1",
+    "KRAgg3.notCoord_m1m0_m0m1",
+    "KRAgg3.notCoord_m10m_m0m1",
+    "KRAgg3.notCoord_m100_m0m1",
+    "KRAgg3.notCoord_m101_m0m1",
+    "KRAgg3.notCoord_m11m_m0m1",
+    "KRAgg3.notCoord_m110_m0m1",
+    "KRAgg3.notCoord_m111_m0m1",
+    "KRAgg3.notCoord_0mmm_m0m1",
+    "KRAgg3.notCoord_0m11_m0m1",
+    "KRAgg3.notCoord_mmmm_m00m",
+    "KRAgg3.part3a_length",
+    "KRAgg3.part3a_not_coord",
+    "KRAgg3.part3b_length",
+    "KRAgg3.part3b_not_coord",
+    "KRAgg3.part3c_length",
+    "KRAgg3.part3c_not_coord",
+    "KRAgg3.part3_length",
+    "KRAgg3.part3_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB23.lean",
+   "module": "KorasRussell.Cert.KRB23",
+   "post_id": "mx73kaac-tkfo23",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "d7688f5b38f8893f866171a87e73da7ebbbf1e8dc2061b3dc3548d1c9605d1f8",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB23.crit_mmm0_m00m",
+    "KRB23.crit_mmm1_m00m",
+    "KRB23.crit_mm0m_m00m",
+    "KRB23.crit_mm00_m00m",
+    "KRB23.crit_mm01_m00m",
+    "KRB23.crit_m00m_m00m",
+    "KRB23.crit_m000_m00m",
+    "KRB23.crit_m1m0_m00m",
+    "KRB23.crit_m1m1_m00m",
+    "KRB23.crit_m101_m00m",
+    "KRB23.crit_m0mm_m000",
+    "KRB23.crit_m000_m000",
+    "KRB23.crit_mmmm_m001",
+    "KRB23.crit_mmm0_m001",
+    "KRB23.crit_mmm1_m001",
+    "KRB23.crit_mm0m_m001",
+    "KRB23.crit_mm01_m001",
+    "KRB23.crit_m00m_m001",
+    "KRB23.crit_m001_m001",
+    "KRB23.crit_m1mm_m001",
+    "KRB23.crit_m1m0_m001",
+    "KRB23.crit_m10m_m001",
+    "KRB23.crit_m100_m001",
+    "KRB23.crit_mmmm_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB24.lean",
+   "module": "KorasRussell.Cert.KRB24",
+   "post_id": "mx73kaff-ipsl9c",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "d0c5cf7f705bae6dd0f7dc650840dca48205ba00897a336f7d4c8720abd9fb3c",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB24.crit_mmm0_m1mm",
+    "KRB24.crit_mmm1_m1mm",
+    "KRB24.crit_mm0m_m1mm",
+    "KRB24.crit_mm00_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB25.lean",
+   "module": "KorasRussell.Cert.KRB25",
+   "post_id": "mx73kakv-d142jj",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "e1997f994f653b70c089b4388ec570fef1051cb985b77b2a70c89c57fbf84908",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB25.crit_mm01_m1mm",
+    "KRB25.crit_mm1m_m1mm",
+    "KRB25.crit_mm10_m1mm",
+    "KRB25.crit_mm11_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB26.lean",
+   "module": "KorasRussell.Cert.KRB26",
+   "post_id": "mx73kapv-4866lz",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "1969c5674bf569598c9518193a993d37febf74f5bd78aba9f8760aa1e6b4370b",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB26.crit_m0m1_m1mm",
+    "KRB26.crit_m001_m1mm",
+    "KRB26.crit_m01m_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB27.lean",
+   "module": "KorasRussell.Cert.KRB27",
+   "post_id": "mx73kav5-iu66ur",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "3aa2f0162471be0a62c60ce408658d92c98f388b4688967edb0bcbd8e405bc2c",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB27.crit_m010_m1mm",
+    "KRB27.crit_m011_m1mm",
+    "KRB27.crit_m1mm_m1mm",
+    "KRB27.crit_m1m0_m1mm",
+    "KRB27.crit_m10m_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB28.lean",
+   "module": "KorasRussell.Cert.KRB28",
+   "post_id": "mx73kb0g-8yatkf",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "42746d5ef841ad9d082c4dc2ed7da18f6d835022f43ac0aeaa8bd331c852165e",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB28.crit_m100_m1mm",
+    "KRB28.crit_m101_m1mm",
+    "KRB28.crit_m110_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB29.lean",
+   "module": "KorasRussell.Cert.KRB29",
+   "post_id": "mx73kb5z-mnkpd4",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "378e2f86e23924a8aaabec0014d5ffb8af37fae0e24efc426c0aeac5a4450ab7",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB29.crit_0mmm_m1mm",
+    "KRB29.crit_0mm0_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB30.lean",
+   "module": "KorasRussell.Cert.KRB30",
+   "post_id": "mx73kbb0-2rl6c0",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "cb4df3e7f6ddd8024fe706744f39bb03c8ee68b0b06d684c75129687cbed1267",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB30.crit_0mm1_m1mm",
+    "KRB30.crit_0m0m_m1mm",
+    "KRB30.crit_0m1m_m1mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB31.lean",
+   "module": "KorasRussell.Cert.KRB31",
+   "post_id": "mx73kbgc-7m876u",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "783dd4a302b04d7534813f7e43efe71ed203dd2337f63ec42895721d042d4a7d",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB31.crit_00m1_m1mm",
+    "KRB31.crit_mmmm_m1m0",
+    "KRB31.crit_mmm0_m1m0",
+    "KRB31.crit_mmm1_m1m0",
+    "KRB31.crit_mm0m_m1m0",
+    "KRB31.crit_mm00_m1m0",
+    "KRB31.crit_mm01_m1m0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg4.lean",
+   "module": "KorasRussell.Cert.KRAgg4",
+   "post_id": "mx73oqy2-rgccd5",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73kaac_tkfo23",
+    "import LongTable.P_mx73kaff_ipsl9c",
+    "import LongTable.P_mx73kakv_d142jj",
+    "import LongTable.P_mx73kapv_4866lz",
+    "import LongTable.P_mx73kav5_iu66ur",
+    "import LongTable.P_mx73kb0g_8yatkf",
+    "import LongTable.P_mx73kb5z_mnkpd4",
+    "import LongTable.P_mx73kbb0_2rl6c0",
+    "import LongTable.P_mx73kbgc_7m876u"
+   ],
+   "code_sha256": "5fd68180e70b6d71688f769236149aba849978df2c70b1455f313a0a937d0d60",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB23",
+    "KorasRussell.Cert.KRB24",
+    "KorasRussell.Cert.KRB25",
+    "KorasRussell.Cert.KRB26",
+    "KorasRussell.Cert.KRB27",
+    "KorasRussell.Cert.KRB28",
+    "KorasRussell.Cert.KRB29",
+    "KorasRussell.Cert.KRB30",
+    "KorasRussell.Cert.KRB31"
+   ],
+   "theorems": [
+    "KRAgg4.notCoord_mmm0_m00m",
+    "KRAgg4.notCoord_mmm1_m00m",
+    "KRAgg4.notCoord_mm0m_m00m",
+    "KRAgg4.notCoord_mm00_m00m",
+    "KRAgg4.notCoord_mm01_m00m",
+    "KRAgg4.notCoord_m00m_m00m",
+    "KRAgg4.notCoord_m000_m00m",
+    "KRAgg4.notCoord_m1m0_m00m",
+    "KRAgg4.notCoord_m1m1_m00m",
+    "KRAgg4.notCoord_m101_m00m",
+    "KRAgg4.notCoord_m0mm_m000",
+    "KRAgg4.notCoord_m000_m000",
+    "KRAgg4.notCoord_mmmm_m001",
+    "KRAgg4.notCoord_mmm0_m001",
+    "KRAgg4.notCoord_mmm1_m001",
+    "KRAgg4.notCoord_mm0m_m001",
+    "KRAgg4.notCoord_mm01_m001",
+    "KRAgg4.notCoord_m00m_m001",
+    "KRAgg4.notCoord_m001_m001",
+    "KRAgg4.notCoord_m1mm_m001",
+    "KRAgg4.notCoord_m1m0_m001",
+    "KRAgg4.notCoord_m10m_m001",
+    "KRAgg4.notCoord_m100_m001",
+    "KRAgg4.notCoord_mmmm_m1mm",
+    "KRAgg4.notCoord_mmm0_m1mm",
+    "KRAgg4.notCoord_mmm1_m1mm",
+    "KRAgg4.notCoord_mm0m_m1mm",
+    "KRAgg4.notCoord_mm00_m1mm",
+    "KRAgg4.notCoord_mm01_m1mm",
+    "KRAgg4.notCoord_mm1m_m1mm",
+    "KRAgg4.notCoord_mm10_m1mm",
+    "KRAgg4.notCoord_mm11_m1mm",
+    "KRAgg4.notCoord_m0m1_m1mm",
+    "KRAgg4.notCoord_m001_m1mm",
+    "KRAgg4.notCoord_m01m_m1mm",
+    "KRAgg4.notCoord_m010_m1mm",
+    "KRAgg4.notCoord_m011_m1mm",
+    "KRAgg4.notCoord_m1mm_m1mm",
+    "KRAgg4.notCoord_m1m0_m1mm",
+    "KRAgg4.notCoord_m10m_m1mm",
+    "KRAgg4.notCoord_m100_m1mm",
+    "KRAgg4.notCoord_m101_m1mm",
+    "KRAgg4.notCoord_m110_m1mm",
+    "KRAgg4.notCoord_0mmm_m1mm",
+    "KRAgg4.notCoord_0mm0_m1mm",
+    "KRAgg4.notCoord_0mm1_m1mm",
+    "KRAgg4.notCoord_0m0m_m1mm",
+    "KRAgg4.notCoord_0m1m_m1mm",
+    "KRAgg4.notCoord_00m1_m1mm",
+    "KRAgg4.notCoord_mmmm_m1m0",
+    "KRAgg4.notCoord_mmm0_m1m0",
+    "KRAgg4.notCoord_mmm1_m1m0",
+    "KRAgg4.notCoord_mm0m_m1m0",
+    "KRAgg4.notCoord_mm00_m1m0",
+    "KRAgg4.notCoord_mm01_m1m0",
+    "KRAgg4.part4a_length",
+    "KRAgg4.part4a_not_coord",
+    "KRAgg4.part4b_length",
+    "KRAgg4.part4b_not_coord",
+    "KRAgg4.part4c_length",
+    "KRAgg4.part4c_not_coord",
+    "KRAgg4.part4_length",
+    "KRAgg4.part4_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB32.lean",
+   "module": "KorasRussell.Cert.KRB32",
+   "post_id": "mx73kblk-v1vd8o",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "8b95d06a549cff922110593aeef28b9cb76571692150a0370ca5bc509a2fadea",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB32.crit_mm1m_m1m0",
+    "KRB32.crit_mm10_m1m0",
+    "KRB32.crit_mm11_m1m0",
+    "KRB32.crit_m0mm_m1m0",
+    "KRB32.crit_m0m1_m1m0",
+    "KRB32.crit_m00m_m1m0",
+    "KRB32.crit_m001_m1m0",
+    "KRB32.crit_m01m_m1m0",
+    "KRB32.crit_m010_m1m0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB33.lean",
+   "module": "KorasRussell.Cert.KRB33",
+   "post_id": "mx73kbre-17r1k1",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "c5327a4f1fed454e99b0fb8f65b328623393b161e506e39b4153ef29887f25f8",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB33.crit_m011_m1m0",
+    "KRB33.crit_m1mm_m1m0",
+    "KRB33.crit_m1m0_m1m0",
+    "KRB33.crit_m10m_m1m0",
+    "KRB33.crit_m100_m1m0",
+    "KRB33.crit_m101_m1m0",
+    "KRB33.crit_m11m_m1m0",
+    "KRB33.crit_m111_m1m0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB34.lean",
+   "module": "KorasRussell.Cert.KRB34",
+   "post_id": "mx73kbwt-4svg2k",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "6b87ce37134e6430fe2b92d9f21b5eb8fd968a863d15e642e5e4388f61f5defc",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB34.crit_0mmm_m1m0",
+    "KRB34.crit_0mm0_m1m0",
+    "KRB34.crit_0mm1_m1m0",
+    "KRB34.crit_mmmm_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB35.lean",
+   "module": "KorasRussell.Cert.KRB35",
+   "post_id": "mx73kc1z-ag1psv",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "51306f320e79497de3e7ec342682eda967e11df00952d90cef9c03db1ad16a28",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB35.crit_mmm0_m1m1",
+    "KRB35.crit_mmm1_m1m1",
+    "KRB35.crit_mm0m_m1m1",
+    "KRB35.crit_mm00_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB36.lean",
+   "module": "KorasRussell.Cert.KRB36",
+   "post_id": "mx73lrfy-dlp32y",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "0a9164ad1bce1b7508fd9e7e4327103c9ac4f623ab19cdebc89f51ed86f272c2",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB36.crit_mm01_m1m1",
+    "KRB36.crit_mm1m_m1m1",
+    "KRB36.crit_mm10_m1m1",
+    "KRB36.crit_mm11_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB37.lean",
+   "module": "KorasRussell.Cert.KRB37",
+   "post_id": "mx73lrl1-ogi2km",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "ebb72cc1df2091647020fe6d0b1705f526313096f885d8ffcebb269aeb805135",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB37.crit_m0mm_m1m1",
+    "KRB37.crit_m00m_m1m1",
+    "KRB37.crit_m01m_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB38.lean",
+   "module": "KorasRussell.Cert.KRB38",
+   "post_id": "mx73lrqp-1eo7s6",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "9a512d02b9595b4782aff6e51d4f96e38edf78f7718846b6b16e8984fa93dd46",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB38.crit_m010_m1m1",
+    "KRB38.crit_m011_m1m1",
+    "KRB38.crit_m1mm_m1m1",
+    "KRB38.crit_m1m1_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB39.lean",
+   "module": "KorasRussell.Cert.KRB39",
+   "post_id": "mx73lrvr-ycnmsq",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "82eeab71c3847435fe43e4eba7475696d6def67875c5b54c519739d2b69ddb24",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB39.crit_m10m_m1m1",
+    "KRB39.crit_m100_m1m1",
+    "KRB39.crit_m101_m1m1",
+    "KRB39.crit_m110_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB40.lean",
+   "module": "KorasRussell.Cert.KRB40",
+   "post_id": "mx73ls11-1bd8ev",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "80371f1b0c3d4e03d64136966f0abf3a89df1eafbb6eae6407e6409ef7e32b28",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB40.crit_0mmm_m1m1",
+    "KRB40.crit_0mm0_m1m1",
+    "KRB40.crit_0mm1_m1m1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg5.lean",
+   "module": "KorasRussell.Cert.KRAgg5",
+   "post_id": "mx73or51-2nwq5s",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73kblk_v1vd8o",
+    "import LongTable.P_mx73kbre_17r1k1",
+    "import LongTable.P_mx73kbwt_4svg2k",
+    "import LongTable.P_mx73kc1z_ag1psv",
+    "import LongTable.P_mx73lrfy_dlp32y",
+    "import LongTable.P_mx73lrl1_ogi2km",
+    "import LongTable.P_mx73lrqp_1eo7s6",
+    "import LongTable.P_mx73lrvr_ycnmsq",
+    "import LongTable.P_mx73ls11_1bd8ev"
+   ],
+   "code_sha256": "a80fcbb513cafeceb05c2e816f3cf6a869ee9d44af199dd565ea8a6a44a9770e",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB32",
+    "KorasRussell.Cert.KRB33",
+    "KorasRussell.Cert.KRB34",
+    "KorasRussell.Cert.KRB35",
+    "KorasRussell.Cert.KRB36",
+    "KorasRussell.Cert.KRB37",
+    "KorasRussell.Cert.KRB38",
+    "KorasRussell.Cert.KRB39",
+    "KorasRussell.Cert.KRB40"
+   ],
+   "theorems": [
+    "KRAgg5.notCoord_mm1m_m1m0",
+    "KRAgg5.notCoord_mm10_m1m0",
+    "KRAgg5.notCoord_mm11_m1m0",
+    "KRAgg5.notCoord_m0mm_m1m0",
+    "KRAgg5.notCoord_m0m1_m1m0",
+    "KRAgg5.notCoord_m00m_m1m0",
+    "KRAgg5.notCoord_m001_m1m0",
+    "KRAgg5.notCoord_m01m_m1m0",
+    "KRAgg5.notCoord_m010_m1m0",
+    "KRAgg5.notCoord_m011_m1m0",
+    "KRAgg5.notCoord_m1mm_m1m0",
+    "KRAgg5.notCoord_m1m0_m1m0",
+    "KRAgg5.notCoord_m10m_m1m0",
+    "KRAgg5.notCoord_m100_m1m0",
+    "KRAgg5.notCoord_m101_m1m0",
+    "KRAgg5.notCoord_m11m_m1m0",
+    "KRAgg5.notCoord_m111_m1m0",
+    "KRAgg5.notCoord_0mmm_m1m0",
+    "KRAgg5.notCoord_0mm0_m1m0",
+    "KRAgg5.notCoord_0mm1_m1m0",
+    "KRAgg5.notCoord_mmmm_m1m1",
+    "KRAgg5.notCoord_mmm0_m1m1",
+    "KRAgg5.notCoord_mmm1_m1m1",
+    "KRAgg5.notCoord_mm0m_m1m1",
+    "KRAgg5.notCoord_mm00_m1m1",
+    "KRAgg5.notCoord_mm01_m1m1",
+    "KRAgg5.notCoord_mm1m_m1m1",
+    "KRAgg5.notCoord_mm10_m1m1",
+    "KRAgg5.notCoord_mm11_m1m1",
+    "KRAgg5.notCoord_m0mm_m1m1",
+    "KRAgg5.notCoord_m00m_m1m1",
+    "KRAgg5.notCoord_m01m_m1m1",
+    "KRAgg5.notCoord_m010_m1m1",
+    "KRAgg5.notCoord_m011_m1m1",
+    "KRAgg5.notCoord_m1mm_m1m1",
+    "KRAgg5.notCoord_m1m1_m1m1",
+    "KRAgg5.notCoord_m10m_m1m1",
+    "KRAgg5.notCoord_m100_m1m1",
+    "KRAgg5.notCoord_m101_m1m1",
+    "KRAgg5.notCoord_m110_m1m1",
+    "KRAgg5.notCoord_0mmm_m1m1",
+    "KRAgg5.notCoord_0mm0_m1m1",
+    "KRAgg5.notCoord_0mm1_m1m1",
+    "KRAgg5.part5a_length",
+    "KRAgg5.part5a_not_coord",
+    "KRAgg5.part5b_length",
+    "KRAgg5.part5b_not_coord",
+    "KRAgg5.part5_length",
+    "KRAgg5.part5_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB41.lean",
+   "module": "KorasRussell.Cert.KRB41",
+   "post_id": "mx73ls63-2pqbfy",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "e12a211e2e4a3574234f5f12df6874932eea1a464b0f360723a4ea159cad54ce",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB41.crit_0m01_m1m1",
+    "KRB41.crit_0m11_m1m1",
+    "KRB41.crit_00mm_m1m1",
+    "KRB41.crit_mmmm_m10m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB42.lean",
+   "module": "KorasRussell.Cert.KRB42",
+   "post_id": "mx73lsbf-srwx79",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "50bca425ab9317cb46250be15c013940760b1d0a2a22f5213d5386dbe43d7763",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB42.crit_mmm0_m10m",
+    "KRB42.crit_mmm1_m10m",
+    "KRB42.crit_mm0m_m10m",
+    "KRB42.crit_mm00_m10m",
+    "KRB42.crit_mm01_m10m",
+    "KRB42.crit_m0mm_m10m",
+    "KRB42.crit_m0m0_m10m",
+    "KRB42.crit_m0m1_m10m",
+    "KRB42.crit_m001_m10m",
+    "KRB42.crit_m1mm_m10m",
+    "KRB42.crit_m1m0_m10m",
+    "KRB42.crit_m1m1_m10m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB43.lean",
+   "module": "KorasRussell.Cert.KRB43",
+   "post_id": "mx73lsh4-s7jcg2",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "b25271e3cf300b90f25167486161909d4f0311d1f5c0ba1bfd36cd532bfe4fba",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB43.crit_m10m_m10m",
+    "KRB43.crit_m100_m10m",
+    "KRB43.crit_0mmm_m10m",
+    "KRB43.crit_0m0m_m10m",
+    "KRB43.crit_mmmm_m100",
+    "KRB43.crit_mmm0_m100",
+    "KRB43.crit_mmm1_m100",
+    "KRB43.crit_mm0m_m100",
+    "KRB43.crit_mm00_m100",
+    "KRB43.crit_mm01_m100",
+    "KRB43.crit_m0mm_m100",
+    "KRB43.crit_m0m0_m100",
+    "KRB43.crit_m0m1_m100",
+    "KRB43.crit_m00m_m100",
+    "KRB43.crit_m001_m100",
+    "KRB43.crit_m1mm_m100",
+    "KRB43.crit_m1m0_m100",
+    "KRB43.crit_m10m_m100"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB44.lean",
+   "module": "KorasRussell.Cert.KRB44",
+   "post_id": "mx73lsmi-ndspvh",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "63b1943fde101d43317e6cae34865401a24b9ccc1c4eab228e30723da8c6e865",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB44.crit_m100_m100",
+    "KRB44.crit_mmmm_m101",
+    "KRB44.crit_mmm0_m101",
+    "KRB44.crit_mmm1_m101",
+    "KRB44.crit_mm0m_m101",
+    "KRB44.crit_mm00_m101",
+    "KRB44.crit_mm01_m101",
+    "KRB44.crit_m0mm_m101",
+    "KRB44.crit_m0m0_m101",
+    "KRB44.crit_m0m1_m101",
+    "KRB44.crit_m00m_m101",
+    "KRB44.crit_m1mm_m101"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB45.lean",
+   "module": "KorasRussell.Cert.KRB45",
+   "post_id": "mx73lssb-d66fhh",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "4101eaef94e9e147b499bd04821772b1876c1fd91096a0b41d231d8cd5eaac98",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB45.crit_m1m0_m101",
+    "KRB45.crit_m1m1_m101",
+    "KRB45.crit_m10m_m101",
+    "KRB45.crit_m101_m101",
+    "KRB45.crit_0mm1_m101",
+    "KRB45.crit_0m01_m101",
+    "KRB45.crit_mmmm_0mmm",
+    "KRB45.crit_mmm0_0mmm",
+    "KRB45.crit_mmm1_0mmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB46.lean",
+   "module": "KorasRussell.Cert.KRB46",
+   "post_id": "mx73lsxn-wbm2mf",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "9cc55d95bb3f92a8a588024b8b6cd058e522f05ad7651f3bb7ed724f531486d3",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB46.crit_mm0m_0mmm",
+    "KRB46.crit_mm00_0mmm",
+    "KRB46.crit_mm01_0mmm",
+    "KRB46.crit_mm1m_0mmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB47.lean",
+   "module": "KorasRussell.Cert.KRB47",
+   "post_id": "mx73lt38-vqv2yj",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "df83e24e9bf93ddc0fef9aac51de542ff4cd5b4502d66292c00fdfb1056aa2d1",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB47.crit_mm10_0mmm",
+    "KRB47.crit_mm11_0mmm",
+    "KRB47.crit_m0mm_0mmm",
+    "KRB47.crit_m0m0_0mmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB48.lean",
+   "module": "KorasRussell.Cert.KRB48",
+   "post_id": "mx73lt8q-gl2oet",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "b327ca8ae07388554f93decb71a30cfa77555000fdc63da3564c58f0ca556338",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB48.crit_m0m1_0mmm",
+    "KRB48.crit_m00m_0mmm",
+    "KRB48.crit_m01m_0mmm",
+    "KRB48.crit_m1mm_0mmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB49.lean",
+   "module": "KorasRussell.Cert.KRB49",
+   "post_id": "mx73lte5-x7vei9",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "5debf43d88ea7fe9faa3ef008ca5f9bd357c609a8fb3eed465e92c48ca5e6a59",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB49.crit_m1m0_0mmm",
+    "KRB49.crit_m1m1_0mmm",
+    "KRB49.crit_m10m_0mmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg6.lean",
+   "module": "KorasRussell.Cert.KRAgg6",
+   "post_id": "mx73orbz-bcbi4l",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73ls63_2pqbfy",
+    "import LongTable.P_mx73lsbf_srwx79",
+    "import LongTable.P_mx73lsh4_s7jcg2",
+    "import LongTable.P_mx73lsmi_ndspvh",
+    "import LongTable.P_mx73lssb_d66fhh",
+    "import LongTable.P_mx73lsxn_wbm2mf",
+    "import LongTable.P_mx73lt38_vqv2yj",
+    "import LongTable.P_mx73lt8q_gl2oet",
+    "import LongTable.P_mx73lte5_x7vei9"
+   ],
+   "code_sha256": "b7390b1fe7fd4c423cfe91ab72f5b3f2471a37e70deef527cefc4494469e2900",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB41",
+    "KorasRussell.Cert.KRB42",
+    "KorasRussell.Cert.KRB43",
+    "KorasRussell.Cert.KRB44",
+    "KorasRussell.Cert.KRB45",
+    "KorasRussell.Cert.KRB46",
+    "KorasRussell.Cert.KRB47",
+    "KorasRussell.Cert.KRB48",
+    "KorasRussell.Cert.KRB49"
+   ],
+   "theorems": [
+    "KRAgg6.notCoord_0m01_m1m1",
+    "KRAgg6.notCoord_0m11_m1m1",
+    "KRAgg6.notCoord_00mm_m1m1",
+    "KRAgg6.notCoord_mmmm_m10m",
+    "KRAgg6.notCoord_mmm0_m10m",
+    "KRAgg6.notCoord_mmm1_m10m",
+    "KRAgg6.notCoord_mm0m_m10m",
+    "KRAgg6.notCoord_mm00_m10m",
+    "KRAgg6.notCoord_mm01_m10m",
+    "KRAgg6.notCoord_m0mm_m10m",
+    "KRAgg6.notCoord_m0m0_m10m",
+    "KRAgg6.notCoord_m0m1_m10m",
+    "KRAgg6.notCoord_m001_m10m",
+    "KRAgg6.notCoord_m1mm_m10m",
+    "KRAgg6.notCoord_m1m0_m10m",
+    "KRAgg6.notCoord_m1m1_m10m",
+    "KRAgg6.notCoord_m10m_m10m",
+    "KRAgg6.notCoord_m100_m10m",
+    "KRAgg6.notCoord_0mmm_m10m",
+    "KRAgg6.notCoord_0m0m_m10m",
+    "KRAgg6.notCoord_mmmm_m100",
+    "KRAgg6.notCoord_mmm0_m100",
+    "KRAgg6.notCoord_mmm1_m100",
+    "KRAgg6.notCoord_mm0m_m100",
+    "KRAgg6.notCoord_mm00_m100",
+    "KRAgg6.notCoord_mm01_m100",
+    "KRAgg6.notCoord_m0mm_m100",
+    "KRAgg6.notCoord_m0m0_m100",
+    "KRAgg6.notCoord_m0m1_m100",
+    "KRAgg6.notCoord_m00m_m100",
+    "KRAgg6.notCoord_m001_m100",
+    "KRAgg6.notCoord_m1mm_m100",
+    "KRAgg6.notCoord_m1m0_m100",
+    "KRAgg6.notCoord_m10m_m100",
+    "KRAgg6.notCoord_m100_m100",
+    "KRAgg6.notCoord_mmmm_m101",
+    "KRAgg6.notCoord_mmm0_m101",
+    "KRAgg6.notCoord_mmm1_m101",
+    "KRAgg6.notCoord_mm0m_m101",
+    "KRAgg6.notCoord_mm00_m101",
+    "KRAgg6.notCoord_mm01_m101",
+    "KRAgg6.notCoord_m0mm_m101",
+    "KRAgg6.notCoord_m0m0_m101",
+    "KRAgg6.notCoord_m0m1_m101",
+    "KRAgg6.notCoord_m00m_m101",
+    "KRAgg6.notCoord_m1mm_m101",
+    "KRAgg6.notCoord_m1m0_m101",
+    "KRAgg6.notCoord_m1m1_m101",
+    "KRAgg6.notCoord_m10m_m101",
+    "KRAgg6.notCoord_m101_m101",
+    "KRAgg6.notCoord_0mm1_m101",
+    "KRAgg6.notCoord_0m01_m101",
+    "KRAgg6.notCoord_mmmm_0mmm",
+    "KRAgg6.notCoord_mmm0_0mmm",
+    "KRAgg6.notCoord_mmm1_0mmm",
+    "KRAgg6.notCoord_mm0m_0mmm",
+    "KRAgg6.notCoord_mm00_0mmm",
+    "KRAgg6.notCoord_mm01_0mmm",
+    "KRAgg6.notCoord_mm1m_0mmm",
+    "KRAgg6.notCoord_mm10_0mmm",
+    "KRAgg6.notCoord_mm11_0mmm",
+    "KRAgg6.notCoord_m0mm_0mmm",
+    "KRAgg6.notCoord_m0m0_0mmm",
+    "KRAgg6.notCoord_m0m1_0mmm",
+    "KRAgg6.notCoord_m00m_0mmm",
+    "KRAgg6.notCoord_m01m_0mmm",
+    "KRAgg6.notCoord_m1mm_0mmm",
+    "KRAgg6.notCoord_m1m0_0mmm",
+    "KRAgg6.notCoord_m1m1_0mmm",
+    "KRAgg6.notCoord_m10m_0mmm",
+    "KRAgg6.part6a_length",
+    "KRAgg6.part6a_not_coord",
+    "KRAgg6.part6b_length",
+    "KRAgg6.part6b_not_coord",
+    "KRAgg6.part6c_length",
+    "KRAgg6.part6c_not_coord",
+    "KRAgg6.part6_length",
+    "KRAgg6.part6_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB50.lean",
+   "module": "KorasRussell.Cert.KRB50",
+   "post_id": "mx73ltjb-u4byya",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "3f12999c010e63a54cb6ab5bc7bd70db9674cdb5474b0e0aedec913a58fa438a",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB50.crit_m11m_0mmm",
+    "KRB50.crit_0mmm_0mmm",
+    "KRB50.crit_0mm0_0mmm",
+    "KRB50.crit_0m0m_0mmm",
+    "KRB50.crit_0m00_0mmm",
+    "KRB50.crit_0m01_0mmm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB51.lean",
+   "module": "KorasRussell.Cert.KRB51",
+   "post_id": "mx73n94b-sut8vz",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "d76344c2189668980f342462fee7fcae29431f01739b8bd3f00c827c9563067a",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB51.crit_0m10_0mmm",
+    "KRB51.crit_00m1_0mmm",
+    "KRB51.crit_mmmm_0mm0",
+    "KRB51.crit_mmm0_0mm0",
+    "KRB51.crit_mmm1_0mm0",
+    "KRB51.crit_mm0m_0mm0",
+    "KRB51.crit_mm00_0mm0",
+    "KRB51.crit_mm01_0mm0",
+    "KRB51.crit_mm1m_0mm0",
+    "KRB51.crit_mm10_0mm0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB52.lean",
+   "module": "KorasRussell.Cert.KRB52",
+   "post_id": "mx73n992-ynhf2j",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "d6ea90f5afd61267016fedcc961213e88c24a623d84f5d2c9c3388e6285b7464",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB52.crit_mm11_0mm0",
+    "KRB52.crit_m0mm_0mm0",
+    "KRB52.crit_m0m0_0mm0",
+    "KRB52.crit_m0m1_0mm0",
+    "KRB52.crit_m1mm_0mm0",
+    "KRB52.crit_m1m0_0mm0",
+    "KRB52.crit_m1m1_0mm0",
+    "KRB52.crit_0mmm_0mm0",
+    "KRB52.crit_0mm0_0mm0",
+    "KRB52.crit_0m0m_0mm0"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB53.lean",
+   "module": "KorasRussell.Cert.KRB53",
+   "post_id": "mx73n9dw-pvi645",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "1ad7722ef16807322e496904ed404181e9bab57241ba3c2cd401f9bee0b245ce",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB53.crit_0m00_0mm0",
+    "KRB53.crit_0m01_0mm0",
+    "KRB53.crit_0m1m_0mm0",
+    "KRB53.crit_0m11_0mm0",
+    "KRB53.crit_mmmm_0mm1",
+    "KRB53.crit_mmm0_0mm1",
+    "KRB53.crit_mmm1_0mm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB54.lean",
+   "module": "KorasRussell.Cert.KRB54",
+   "post_id": "mx73n9iq-sh08ei",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "be064ad4dbb8310e13bebb0809f2d76f288699c251670762d6d7447d3be297c6",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB54.crit_mm0m_0mm1",
+    "KRB54.crit_mm00_0mm1",
+    "KRB54.crit_mm01_0mm1",
+    "KRB54.crit_mm1m_0mm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB55.lean",
+   "module": "KorasRussell.Cert.KRB55",
+   "post_id": "mx73n9ni-2nsnsl",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "c7d8e862c59bdd1cea59fe41d32afa482cace62d4090cc93bcfa8362edef8054",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB55.crit_mm10_0mm1",
+    "KRB55.crit_mm11_0mm1",
+    "KRB55.crit_m0mm_0mm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB56.lean",
+   "module": "KorasRussell.Cert.KRB56",
+   "post_id": "mx73n9sf-5c50pi",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "5d55ed3a0caeed720c1dcd5dfdafda1b52f1fcc2ac92091f4bbf0769d6aa1b23",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB56.crit_m0m0_0mm1",
+    "KRB56.crit_m0m1_0mm1",
+    "KRB56.crit_m001_0mm1",
+    "KRB56.crit_m011_0mm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB57.lean",
+   "module": "KorasRussell.Cert.KRB57",
+   "post_id": "mx73n9xc-tlddmm",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "7958ca25d74588e8f993129172f3e57c6b0d7112d4fc8d3cf12b821af63c0d55",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB57.crit_m1mm_0mm1",
+    "KRB57.crit_m1m0_0mm1",
+    "KRB57.crit_m1m1_0mm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB58.lean",
+   "module": "KorasRussell.Cert.KRB58",
+   "post_id": "mx73na2g-yuusls",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "b707703590fd6bc85d5d562017c6651f00d4d9586c5e75b3c79c5248be322350",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB58.crit_m101_0mm1",
+    "KRB58.crit_m111_0mm1",
+    "KRB58.crit_0mmm_0mm1",
+    "KRB58.crit_0mm1_0mm1",
+    "KRB58.crit_0m0m_0mm1",
+    "KRB58.crit_0m00_0mm1"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg7.lean",
+   "module": "KorasRussell.Cert.KRAgg7",
+   "post_id": "mx73oriz-sct45b",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73ltjb_u4byya",
+    "import LongTable.P_mx73n94b_sut8vz",
+    "import LongTable.P_mx73n992_ynhf2j",
+    "import LongTable.P_mx73n9dw_pvi645",
+    "import LongTable.P_mx73n9iq_sh08ei",
+    "import LongTable.P_mx73n9ni_2nsnsl",
+    "import LongTable.P_mx73n9sf_5c50pi",
+    "import LongTable.P_mx73n9xc_tlddmm",
+    "import LongTable.P_mx73na2g_yuusls"
+   ],
+   "code_sha256": "ae8883cb3d73a27941b2d913e370025006fa3712b3b18100fba7e514c155f8f5",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB50",
+    "KorasRussell.Cert.KRB51",
+    "KorasRussell.Cert.KRB52",
+    "KorasRussell.Cert.KRB53",
+    "KorasRussell.Cert.KRB54",
+    "KorasRussell.Cert.KRB55",
+    "KorasRussell.Cert.KRB56",
+    "KorasRussell.Cert.KRB57",
+    "KorasRussell.Cert.KRB58"
+   ],
+   "theorems": [
+    "KRAgg7.notCoord_m11m_0mmm",
+    "KRAgg7.notCoord_0mmm_0mmm",
+    "KRAgg7.notCoord_0mm0_0mmm",
+    "KRAgg7.notCoord_0m0m_0mmm",
+    "KRAgg7.notCoord_0m00_0mmm",
+    "KRAgg7.notCoord_0m01_0mmm",
+    "KRAgg7.notCoord_0m10_0mmm",
+    "KRAgg7.notCoord_00m1_0mmm",
+    "KRAgg7.notCoord_mmmm_0mm0",
+    "KRAgg7.notCoord_mmm0_0mm0",
+    "KRAgg7.notCoord_mmm1_0mm0",
+    "KRAgg7.notCoord_mm0m_0mm0",
+    "KRAgg7.notCoord_mm00_0mm0",
+    "KRAgg7.notCoord_mm01_0mm0",
+    "KRAgg7.notCoord_mm1m_0mm0",
+    "KRAgg7.notCoord_mm10_0mm0",
+    "KRAgg7.notCoord_mm11_0mm0",
+    "KRAgg7.notCoord_m0mm_0mm0",
+    "KRAgg7.notCoord_m0m0_0mm0",
+    "KRAgg7.notCoord_m0m1_0mm0",
+    "KRAgg7.notCoord_m1mm_0mm0",
+    "KRAgg7.notCoord_m1m0_0mm0",
+    "KRAgg7.notCoord_m1m1_0mm0",
+    "KRAgg7.notCoord_0mmm_0mm0",
+    "KRAgg7.notCoord_0mm0_0mm0",
+    "KRAgg7.notCoord_0m0m_0mm0",
+    "KRAgg7.notCoord_0m00_0mm0",
+    "KRAgg7.notCoord_0m01_0mm0",
+    "KRAgg7.notCoord_0m1m_0mm0",
+    "KRAgg7.notCoord_0m11_0mm0",
+    "KRAgg7.notCoord_mmmm_0mm1",
+    "KRAgg7.notCoord_mmm0_0mm1",
+    "KRAgg7.notCoord_mmm1_0mm1",
+    "KRAgg7.notCoord_mm0m_0mm1",
+    "KRAgg7.notCoord_mm00_0mm1",
+    "KRAgg7.notCoord_mm01_0mm1",
+    "KRAgg7.notCoord_mm1m_0mm1",
+    "KRAgg7.notCoord_mm10_0mm1",
+    "KRAgg7.notCoord_mm11_0mm1",
+    "KRAgg7.notCoord_m0mm_0mm1",
+    "KRAgg7.notCoord_m0m0_0mm1",
+    "KRAgg7.notCoord_m0m1_0mm1",
+    "KRAgg7.notCoord_m001_0mm1",
+    "KRAgg7.notCoord_m011_0mm1",
+    "KRAgg7.notCoord_m1mm_0mm1",
+    "KRAgg7.notCoord_m1m0_0mm1",
+    "KRAgg7.notCoord_m1m1_0mm1",
+    "KRAgg7.notCoord_m101_0mm1",
+    "KRAgg7.notCoord_m111_0mm1",
+    "KRAgg7.notCoord_0mmm_0mm1",
+    "KRAgg7.notCoord_0mm1_0mm1",
+    "KRAgg7.notCoord_0m0m_0mm1",
+    "KRAgg7.notCoord_0m00_0mm1",
+    "KRAgg7.part7a_length",
+    "KRAgg7.part7a_not_coord",
+    "KRAgg7.part7b_length",
+    "KRAgg7.part7b_not_coord",
+    "KRAgg7.part7c_length",
+    "KRAgg7.part7c_not_coord",
+    "KRAgg7.part7_length",
+    "KRAgg7.part7_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB59.lean",
+   "module": "KorasRussell.Cert.KRB59",
+   "post_id": "mx73na7k-je84ju",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "ff7a846126a91ff21e380d74aa889384694137f01a48b97bc89435bd6cdeb847",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB59.crit_0m01_0mm1",
+    "KRB59.crit_0m10_0mm1",
+    "KRB59.crit_00mm_0mm1",
+    "KRB59.crit_mmmm_0m0m",
+    "KRB59.crit_mmm0_0m0m",
+    "KRB59.crit_mmm1_0m0m",
+    "KRB59.crit_mm0m_0m0m",
+    "KRB59.crit_mm00_0m0m",
+    "KRB59.crit_mm01_0m0m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB60.lean",
+   "module": "KorasRussell.Cert.KRB60",
+   "post_id": "mx73nacg-747hjb",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "22571cd967824b4f5f9f7859f698250d13d419a18223e22404c0a58f8fcfb2b7",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB60.crit_m0mm_0m0m",
+    "KRB60.crit_m00m_0m0m",
+    "KRB60.crit_m1mm_0m0m",
+    "KRB60.crit_m10m_0m0m",
+    "KRB60.crit_0mmm_0m0m",
+    "KRB60.crit_0mm0_0m0m",
+    "KRB60.crit_0mm1_0m0m",
+    "KRB60.crit_0m0m_0m0m",
+    "KRB60.crit_0m00_0m0m",
+    "KRB60.crit_mmmm_0m00",
+    "KRB60.crit_mmm0_0m00",
+    "KRB60.crit_mmm1_0m00",
+    "KRB60.crit_mm0m_0m00",
+    "KRB60.crit_mm00_0m00",
+    "KRB60.crit_mm01_0m00",
+    "KRB60.crit_0m00_0m00",
+    "KRB60.crit_mmmm_0m01",
+    "KRB60.crit_mmm0_0m01",
+    "KRB60.crit_mmm1_0m01"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB61.lean",
+   "module": "KorasRussell.Cert.KRB61",
+   "post_id": "mx73nahm-mzosk5",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "1beb9335eeb71cc1bd701398128e45b5026d962b53099c553060cfede7aa8a90",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB61.crit_mm0m_0m01",
+    "KRB61.crit_mm00_0m01",
+    "KRB61.crit_mm01_0m01",
+    "KRB61.crit_m0m1_0m01",
+    "KRB61.crit_m001_0m01",
+    "KRB61.crit_m1m1_0m01",
+    "KRB61.crit_m101_0m01",
+    "KRB61.crit_0mmm_0m01",
+    "KRB61.crit_0mm0_0m01",
+    "KRB61.crit_0mm1_0m01",
+    "KRB61.crit_0m0m_0m01",
+    "KRB61.crit_0m01_0m01",
+    "KRB61.crit_mmmm_00mm",
+    "KRB61.crit_mmm0_00mm",
+    "KRB61.crit_mmm1_00mm",
+    "KRB61.crit_mm0m_00mm",
+    "KRB61.crit_mm1m_00mm",
+    "KRB61.crit_m0mm_00mm",
+    "KRB61.crit_m00m_00mm",
+    "KRB61.crit_m1mm_00mm",
+    "KRB61.crit_m1m0_00mm"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB62.lean",
+   "module": "KorasRussell.Cert.KRB62",
+   "post_id": "mx73naml-ahow7k",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "76db7f09cda8e957671eb17875059ec8b16332ed8aea7b60612f4f75c9124ced",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB62.crit_m1m1_00mm",
+    "KRB62.crit_m10m_00mm",
+    "KRB62.crit_m11m_00mm",
+    "KRB62.crit_0mmm_00mm",
+    "KRB62.crit_0mm0_00mm",
+    "KRB62.crit_0mm1_00mm",
+    "KRB62.crit_0m0m_00mm",
+    "KRB62.crit_0m1m_00mm",
+    "KRB62.crit_00mm_00mm",
+    "KRB62.crit_mmmm_00m0",
+    "KRB62.crit_mmm0_00m0",
+    "KRB62.crit_mmm1_00m0",
+    "KRB62.crit_m0m0_00m0",
+    "KRB62.crit_m1mm_00m0",
+    "KRB62.crit_m1m0_00m0",
+    "KRB62.crit_m1m1_00m0",
+    "KRB62.crit_0mmm_00m0",
+    "KRB62.crit_0mm1_00m0",
+    "KRB62.crit_00m0_00m0",
+    "KRB62.crit_mmmm_000m",
+    "KRB62.crit_mm0m_000m",
+    "KRB62.crit_m00m_000m",
+    "KRB62.crit_m1mm_000m",
+    "KRB62.crit_m10m_000m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRB63.lean",
+   "module": "KorasRussell.Cert.KRB63",
+   "post_id": "mx73nary-x0xio2",
+   "posted_imports": [
+    "import LongTable.P_mx73ic7t_segygy"
+   ],
+   "code_sha256": "121139af0d70970d24636056239ecc98310be1e29093746babe9519bb3cfdf71",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRTools"
+   ],
+   "theorems": [
+    "KRB63.crit_0mmm_000m",
+    "KRB63.crit_000m_000m"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRAgg8.lean",
+   "module": "KorasRussell.Cert.KRAgg8",
+   "post_id": "mx73orp5-hpavp4",
+   "posted_imports": [
+    "import LongTable.P_mx717ciw_pzqgxn",
+    "import LongTable.P_mx73na7k_je84ju",
+    "import LongTable.P_mx73nacg_747hjb",
+    "import LongTable.P_mx73nahm_mzosk5",
+    "import LongTable.P_mx73naml_ahow7k",
+    "import LongTable.P_mx73nary_x0xio2"
+   ],
+   "code_sha256": "34577d3cea8f4ed4b4debb214b1992d1d506bb8f41a74bc6c315f698f1d530c0",
+   "imports_in_repo": [
+    "KorasRussell.Coord.CoordLemma",
+    "KorasRussell.Cert.KRB59",
+    "KorasRussell.Cert.KRB60",
+    "KorasRussell.Cert.KRB61",
+    "KorasRussell.Cert.KRB62",
+    "KorasRussell.Cert.KRB63"
+   ],
+   "theorems": [
+    "KRAgg8.notCoord_0m01_0mm1",
+    "KRAgg8.notCoord_0m10_0mm1",
+    "KRAgg8.notCoord_00mm_0mm1",
+    "KRAgg8.notCoord_mmmm_0m0m",
+    "KRAgg8.notCoord_mmm0_0m0m",
+    "KRAgg8.notCoord_mmm1_0m0m",
+    "KRAgg8.notCoord_mm0m_0m0m",
+    "KRAgg8.notCoord_mm00_0m0m",
+    "KRAgg8.notCoord_mm01_0m0m",
+    "KRAgg8.notCoord_m0mm_0m0m",
+    "KRAgg8.notCoord_m00m_0m0m",
+    "KRAgg8.notCoord_m1mm_0m0m",
+    "KRAgg8.notCoord_m10m_0m0m",
+    "KRAgg8.notCoord_0mmm_0m0m",
+    "KRAgg8.notCoord_0mm0_0m0m",
+    "KRAgg8.notCoord_0mm1_0m0m",
+    "KRAgg8.notCoord_0m0m_0m0m",
+    "KRAgg8.notCoord_0m00_0m0m",
+    "KRAgg8.notCoord_mmmm_0m00",
+    "KRAgg8.notCoord_mmm0_0m00",
+    "KRAgg8.notCoord_mmm1_0m00",
+    "KRAgg8.notCoord_mm0m_0m00",
+    "KRAgg8.notCoord_mm00_0m00",
+    "KRAgg8.notCoord_mm01_0m00",
+    "KRAgg8.notCoord_0m00_0m00",
+    "KRAgg8.notCoord_mmmm_0m01",
+    "KRAgg8.notCoord_mmm0_0m01",
+    "KRAgg8.notCoord_mmm1_0m01",
+    "KRAgg8.notCoord_mm0m_0m01",
+    "KRAgg8.notCoord_mm00_0m01",
+    "KRAgg8.notCoord_mm01_0m01",
+    "KRAgg8.notCoord_m0m1_0m01",
+    "KRAgg8.notCoord_m001_0m01",
+    "KRAgg8.notCoord_m1m1_0m01",
+    "KRAgg8.notCoord_m101_0m01",
+    "KRAgg8.notCoord_0mmm_0m01",
+    "KRAgg8.notCoord_0mm0_0m01",
+    "KRAgg8.notCoord_0mm1_0m01",
+    "KRAgg8.notCoord_0m0m_0m01",
+    "KRAgg8.notCoord_0m01_0m01",
+    "KRAgg8.notCoord_mmmm_00mm",
+    "KRAgg8.notCoord_mmm0_00mm",
+    "KRAgg8.notCoord_mmm1_00mm",
+    "KRAgg8.notCoord_mm0m_00mm",
+    "KRAgg8.notCoord_mm1m_00mm",
+    "KRAgg8.notCoord_m0mm_00mm",
+    "KRAgg8.notCoord_m00m_00mm",
+    "KRAgg8.notCoord_m1mm_00mm",
+    "KRAgg8.notCoord_m1m0_00mm",
+    "KRAgg8.notCoord_m1m1_00mm",
+    "KRAgg8.notCoord_m10m_00mm",
+    "KRAgg8.notCoord_m11m_00mm",
+    "KRAgg8.notCoord_0mmm_00mm",
+    "KRAgg8.notCoord_0mm0_00mm",
+    "KRAgg8.notCoord_0mm1_00mm",
+    "KRAgg8.notCoord_0m0m_00mm",
+    "KRAgg8.notCoord_0m1m_00mm",
+    "KRAgg8.notCoord_00mm_00mm",
+    "KRAgg8.notCoord_mmmm_00m0",
+    "KRAgg8.notCoord_mmm0_00m0",
+    "KRAgg8.notCoord_mmm1_00m0",
+    "KRAgg8.notCoord_m0m0_00m0",
+    "KRAgg8.notCoord_m1mm_00m0",
+    "KRAgg8.notCoord_m1m0_00m0",
+    "KRAgg8.notCoord_m1m1_00m0",
+    "KRAgg8.notCoord_0mmm_00m0",
+    "KRAgg8.notCoord_0mm1_00m0",
+    "KRAgg8.notCoord_00m0_00m0",
+    "KRAgg8.notCoord_mmmm_000m",
+    "KRAgg8.notCoord_mm0m_000m",
+    "KRAgg8.notCoord_m00m_000m",
+    "KRAgg8.notCoord_m1mm_000m",
+    "KRAgg8.notCoord_m10m_000m",
+    "KRAgg8.notCoord_0mmm_000m",
+    "KRAgg8.notCoord_000m_000m",
+    "KRAgg8.part8a_length",
+    "KRAgg8.part8a_not_coord",
+    "KRAgg8.part8b_length",
+    "KRAgg8.part8b_not_coord",
+    "KRAgg8.part8c_length",
+    "KRAgg8.part8c_not_coord",
+    "KRAgg8.part8_length",
+    "KRAgg8.part8_not_coord"
+   ]
+  },
+  {
+   "path": "KorasRussell/Cert/KRFinal.lean",
+   "module": "KorasRussell.Cert.KRFinal",
+   "post_id": "mx73orvy-ddbw59",
+   "posted_imports": [
+    "import LongTable.P_mx73naz7_baajn4",
+    "import LongTable.P_mx73nb63_0phj1t",
+    "import LongTable.P_mx73oqr0_lcz1iz",
+    "import LongTable.P_mx73oqy2_rgccd5",
+    "import LongTable.P_mx73or51_2nwq5s",
+    "import LongTable.P_mx73orbz_bcbi4l",
+    "import LongTable.P_mx73oriz_sct45b",
+    "import LongTable.P_mx73orp5_hpavp4"
+   ],
+   "code_sha256": "12ced31b019d15b3a9a01859ce976896f54c9bdd98ee5792bcb2b956bd6db271",
+   "imports_in_repo": [
+    "KorasRussell.Cert.KRAgg1",
+    "KorasRussell.Cert.KRAgg2",
+    "KorasRussell.Cert.KRAgg3",
+    "KorasRussell.Cert.KRAgg4",
+    "KorasRussell.Cert.KRAgg5",
+    "KorasRussell.Cert.KRAgg6",
+    "KorasRussell.Cert.KRAgg7",
+    "KorasRussell.Cert.KRAgg8"
+   ],
+   "theorems": [
+    "KRFinal.linwCritReps_length",
+    "KRFinal.linw_critical_reps_not_coord"
+   ]
+  }
+ ]
+}
