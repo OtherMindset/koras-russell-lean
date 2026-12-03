@@ -144,10 +144,17 @@ lake build
 this repository's working tree.
 
 Without Lake, `tools/build_local.sh [Module ...]` compiles the files one at a time with `lean -o` against a
-pre-built Mathlib (paths for `/opt/mathlib` and `/opt/lean435` at the top of the script), into `.lake-local/`. It was
-run on this tree; see its header for what it skips. Files posted with `import Mathlib` are compiled from a copy with
-targeted imports. Mathlib modules that are not built in that Mathlib (the complex-analysis ones that
-`Cert.KRTools` imports, and so everything above it, and `Coord.CertExample`) are reported as skipped.
+pre-built Mathlib (paths for `/opt/mathlib` and `/opt/lean435` at the top of the script), into `.lake-local/`. Files posted with `import Mathlib` are compiled from a copy with targeted imports. `tools/build_certs.py BUDGET` does
+the same for the `Coord` and `Cert` modules, skipping those already built, so a long build can be resumed.
+
+**Local build, 3 December 2026** (Lean 4.35.0, Mathlib `56a00585` with the needed modules built from source, a 2-core
+Linux machine): all 106 Lean files compiled with no errors: the 30 AMS files and `CoordLemma`, `KorasIdentities`
+with `build_local.sh`, and the 74 others (`CertExample`, `KRTools`, `KRB01`-`KRB63`, `KRAgg1`-`KRAgg8`, `KRFinal`)
+with `build_certs.py`, in 597 s in all, peak resident memory 3.9 GB. `#print axioms` on
+`KRFinal.linw_critical_reps_not_coord`, `KRFinal.linwCritReps_length` and the three theorems of `AMS/Final.lean`
+gives `propext`, `Classical.choice` and `Quot.sound` only. `CertExample` and `KorasIdentities` were posted with
+`import Mathlib` and were compiled here with the narrow imports listed in the scripts; the posted files themselves
+were built by the site's runner.
 
 ## Python computations
 
